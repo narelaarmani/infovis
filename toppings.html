@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingredientes de pizza: hombres vs mujeres</title>
+  <style>
+    .viz-root {
+      color-scheme: light;
+      --surface-1: #ffffff;
+      --page: #f9f9f9;
+      --text-primary: #191919;
+      --text-secondary: #666666;
+      --grid: #e7e7e7;
+      --axis: #c2c2c2;
+      --border: rgba(11,11,11,0.10);
+      --hover: rgba(11,11,11,0.04);
+      --series-1: #257de0; /* Hombres */
+      --series-2: #f47230; /* Mujeres */
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:where(:not([data-theme="light"])) .viz-root {
+        color-scheme: dark;
+        --surface-1: #191919;
+        --page: #0b0b0b;
+        --text-primary: #efefef;
+        --text-secondary: #9c9c9c;
+        --grid: #303030;
+        --axis: #474747;
+        --border: rgba(255,255,255,0.10);
+        --hover: rgba(255,255,255,0.05);
+        --series-1: #338ced;
+        --series-2: #e76624;
+      }
+    }
+    :root[data-theme="dark"] .viz-root {
+      color-scheme: dark;
+      --surface-1: #191919;
+      --page: #0b0b0b;
+      --text-primary: #efefef;
+      --text-secondary: #9c9c9c;
+      --grid: #303030;
+      --axis: #474747;
+      --border: rgba(255,255,255,0.10);
+      --hover: rgba(255,255,255,0.05);
+      --series-1: #338ced;
+      --series-2: #e76624;
+    }
+
+    html, body { margin: 0; }
+    body.viz-root {
+      background: var(--page);
+      color: var(--text-primary);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      padding: 24px 16px 48px;
+    }
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 24px 16px;
+    }
+    h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+    .subtitle { color: var(--text-secondary); font-size: 14px; margin: 0 0 16px; line-height: 1.4; }
+
+    .controls {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 8px;
+    }
+    .legend { display: flex; gap: 16px; font-size: 13px; color: var(--text-secondary); }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .tick-swatch { width: 2px; height: 12px; background: var(--text-secondary); display: inline-block; }
+
+    .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    .seg button {
+      font: inherit; font-size: 13px; padding: 5px 10px; border: 0; cursor: pointer;
+      background: transparent; color: var(--text-secondary);
+    }
+    .seg button[aria-pressed="true"] { background: var(--hover); color: var(--text-primary); font-weight: 600; }
+
+    svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .label { font-size: 13px; fill: var(--text-primary); }
+    .axis-text { font-size: 12px; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+    .row-bg { fill: transparent; }
+    .row:hover .row-bg, .row:focus .row-bg { fill: var(--hover); }
+    .row:focus { outline: none; }
+    .row { transition: transform 450ms ease; }
+
+    .tooltip {
+      position: fixed; pointer-events: none; z-index: 10;
+      background: var(--surface-1); color: var(--text-primary);
+      border: 1px solid var(--border); border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      padding: 8px 10px; font-size: 13px; line-height: 1.5;
+      opacity: 0; transition: opacity 100ms;
+      font-variant-numeric: tabular-nums;
+    }
+    .tooltip b { font-weight: 600; }
+    .tooltip .k { color: var(--text-secondary); }
+
+    .note { color: var(--text-secondary); font-size: 12px; margin: 12px 0 0; }
+    details { margin-top: 16px; font-size: 13px; }
+    summary { cursor: pointer; color: var(--text-secondary); }
+    table { border-collapse: collapse; margin-top: 8px; width: 100%; font-variant-numeric: tabular-nums; }
+    th, td { padding: 4px 8px; text-align: right; border-bottom: 1px solid var(--grid); }
+    th:first-child, td:first-child { text-align: left; }
+    th { color: var(--text-secondary); font-weight: 600; }
+  </style>
+</head>
+<body class="viz-root">
+  <div class="card">
+    <h1>¿Qué ingredientes de pizza eligen hombres y mujeres?</h1>
+    <p class="subtitle">% de encuestados que elige cada ingrediente, por género. La raya gris marca el total.</p>
+
+    <div class="controls">
+      <div class="legend" aria-label="Referencias">
+        <span><i class="swatch" style="background:var(--series-1)"></i>Hombres</span>
+        <span><i class="swatch" style="background:var(--series-2)"></i>Mujeres</span>
+        <span><i class="tick-swatch"></i>Total</span>
+      </div>
+      <div class="seg" role="group" aria-label="Ordenar por">
+        <button type="button" data-sort="total" aria-pressed="true">Ordenar por total</button>
+        <button type="button" data-sort="gap" aria-pressed="false">Por diferencia</button>
+      </div>
+    </div>
+
+    <svg id="chart" role="img" aria-labelledby="chart-desc"><desc id="chart-desc">Dot plot del porcentaje de hombres y mujeres que eligen cada ingrediente de pizza.</desc></svg>
+
+    <p class="note">Datos: toppings.csv (Topping, Total, Male, Female). Valores en %.</p>
+
+    <details>
+      <summary>Ver tabla de datos</summary>
+      <table id="table">
+        <thead><tr><th>Ingrediente</th><th>Total</th><th>Hombres</th><th>Mujeres</th><th>Diferencia (H − M)</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </details>
+  </div>
+
+  <div class="tooltip" id="tooltip" role="status"></div>
+
+  <script>
+  (() => {
+    // Data copied from toppings.csv (inline so the page works opening the file directly too)
+    const raw = [
+      ["Mushrooms", "Champiñones", 65, 63, 68],
+      ["Onion", "Cebolla", 62, 62, 63],
+      ["Ham", "Jamón", 61, 66, 56],
+      ["Peppers", "Morrones", 60, 63, 57],
+      ["Chicken", "Pollo", 56, 60, 52],
+      ["Pepperoni", "Pepperoni", 56, 66, 46],
+      ["Tomato", "Tomate", 51, 49, 54],
+      ["Bacon", "Panceta", 49, 56, 43],
+      ["Pineapple", "Ananá", 42, 40, 44],
+      ["Sweetcorn", "Choclo", 42, 38, 46],
+      ["Beef", "Carne", 36, 47, 26],
+      ["Olives", "Aceitunas", 33, 33, 32],
+      ["Chillies", "Ají picante", 31, 42, 22],
+      ["Jalapenos", "Jalapeños", 30, 39, 21],
+      ["Spinach", "Espinaca", 26, 20, 32],
+      ["Pork", "Cerdo", 25, 34, 17],
+      ["Tuna", "Atún", 22, 23, 21],
+      ["Anchovies", "Anchoas", 18, 21, 15],
+      ["Something else", "Otro", 11, 12, 10],
+    ];
+    const data = raw.map(([en, es, total, male, female]) => ({ en, es, total, male, female, gap: male - female }));
+
+    const svg = document.getElementById("chart");
+    const tip = document.getElementById("tooltip");
+    const NS = "http://www.w3.org/2000/svg";
+    const W = 700, rowH = 26, padTop = 28, bottom = 28, left = 112, right = 24;
+    const H = padTop + data.length * rowH + bottom;
+    const xMax = 70;
+    const x = v => left + (v / xMax) * (W - left - right);
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+    const el = (name, attrs = {}, parent = svg) => {
+      const n = document.createElementNS(NS, name);
+      for (const k in attrs) n.setAttribute(k, attrs[k]);
+      parent.appendChild(n);
+      return n;
+    };
+
+    // Gridlines + axis labels
+    for (let v = 0; v <= xMax; v += 10) {
+      el("line", { x1: x(v), x2: x(v), y1: padTop, y2: H - bottom + 4,
+        stroke: v === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 });
+      el("text", { x: x(v), y: H - bottom + 20, "text-anchor": "middle", class: "axis-text" }).textContent = v + "%";
+    }
+
+    // Rows
+    const rows = data.map(d => {
+      const g = el("g", { class: "row", tabindex: 0 });
+      g.setAttribute("aria-label", `${d.es}: total ${d.total}%, hombres ${d.male}%, mujeres ${d.female}%`);
+      el("rect", { class: "row-bg", x: 0, y: -rowH / 2, width: W, height: rowH, rx: 4 }, g);
+      el("text", { x: left - 12, y: 0, dy: "0.35em", "text-anchor": "end", class: "label" }, g).textContent = d.es;
+      el("line", { x1: x(Math.min(d.male, d.female)), x2: x(Math.max(d.male, d.female)), y1: 0, y2: 0,
+        stroke: "var(--axis)", "stroke-width": 2, "stroke-linecap": "round" }, g);
+      el("line", { x1: x(d.total), x2: x(d.total), y1: -7, y2: 7, stroke: "var(--text-secondary)", "stroke-width": 2 }, g);
+      // Draw the further-right dot last isn't needed; 2px surface ring keeps overlaps legible
+      el("circle", { cx: x(d.female), cy: 0, r: 5.5, fill: "var(--series-2)", stroke: "var(--surface-1)", "stroke-width": 2 }, g);
+      el("circle", { cx: x(d.male), cy: 0, r: 5.5, fill: "var(--series-1)", stroke: "var(--surface-1)", "stroke-width": 2 }, g);
+
+      const show = (cx, cy) => {
+        const sign = d.gap > 0 ? "+" : "";
+        const who = d.gap > 0 ? "más hombres" : d.gap < 0 ? "más mujeres" : "igual";
+        tip.innerHTML = `<b>${d.es}</b><br>
+          <span class="k">Hombres</span> ${d.male}%<br>
+          <span class="k">Mujeres</span> ${d.female}%<br>
+          <span class="k">Total</span> ${d.total}%<br>
+          <span class="k">Diferencia</span> ${sign}${d.gap} pts (${who})`;
+        const r = tip.getBoundingClientRect();
+        let lx = cx + 14, ly = cy + 14;
+        if (lx + r.width > innerWidth - 8) lx = cx - r.width - 14;
+        if (ly + r.height > innerHeight - 8) ly = cy - r.height - 14;
+        tip.style.left = lx + "px"; tip.style.top = ly + "px"; tip.style.opacity = 1;
+      };
+      g.addEventListener("mousemove", e => show(e.clientX, e.clientY));
+      g.addEventListener("mouseleave", () => tip.style.opacity = 0);
+      g.addEventListener("focus", () => { const b = g.getBoundingClientRect(); show(b.left + x(d.total) * b.width / W, b.top); });
+      g.addEventListener("blur", () => tip.style.opacity = 0);
+      return { d, g };
+    });
+
+    // Direct labels on the first row (identity not by color alone)
+    const directLabels = el("g", {});
+
+    function layout(key) {
+      const sorted = [...rows].sort((a, b) =>
+        key === "gap" ? b.d.gap - a.d.gap || b.d.total - a.d.total : b.d.total - a.d.total);
+      sorted.forEach((r, i) => r.g.setAttribute("transform", `translate(0, ${padTop + rowH / 2 + i * rowH})`));
+      svg.appendChild(directLabels);
+      directLabels.innerHTML = "";
+      const first = sorted[0].d, y = padTop + rowH / 2 - 11;
+      const lbl = (v, txt, anchor) =>
+        el("text", { x: x(v), y, "text-anchor": anchor, class: "axis-text" }, directLabels).textContent = txt;
+      const mRight = first.male >= first.female;
+      lbl(first.male, "Hombres", mRight ? "start" : "end");
+      lbl(first.female, "Mujeres", mRight ? "end" : "start");
+    }
+
+    document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+      document.querySelectorAll(".seg button").forEach(o => o.setAttribute("aria-pressed", o === b));
+      layout(b.dataset.sort);
+    }));
+    layout("total");
+
+    // Table view
+    const tbody = document.querySelector("#table tbody");
+    data.forEach(d => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `<td>${d.es}</td><td>${d.total}</td><td>${d.male}</td><td>${d.female}</td><td>${d.gap > 0 ? "+" : ""}${d.gap}</td>`;
+      tbody.appendChild(tr);
+    });
+  })();
+  </script>
+</body>
+</html>
