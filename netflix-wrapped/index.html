@@ -57,14 +57,14 @@
     <h1>Mi año en series y películas: 2026</h1>
     <p class="bajada">
       Bajé todos mis datos de Netflix y me pregunté qué dicen de mí: qué miré,
-      cuándo, en qué pantalla y si de verdad hago maratones.
+      cuándo, de qué género y si de verdad hago maratones.
     </p>
 
     <!-- Datos de 2026 (1/1 al 5/12): perfil NARELA, sin trailers ni vistas de menos de 2 minutos, hora de Argentina -->
     <div class="cifras">
       <div class="cifra"><span class="numero">179 h</span><span class="que">frente a Netflix (más de 7 días seguidos)</span></div>
-      <div class="cifra"><span class="numero">39</span><span class="que">series distintas, y 19 películas</span></div>
-      <div class="cifra"><span class="numero">Love Is Blind</span><span class="que">mi serie del año: 23 horas</span></div>
+      <div class="cifra"><span class="numero">38</span><span class="que">series distintas, y 21 películas</span></div>
+      <div class="cifra"><span class="numero">Love Is Blind</span><span class="que">mi serie del año: 13 horas (y 10 más de la versión argentina)</span></div>
       <div class="cifra"><span class="numero">Sábado</span><span class="que">mi día de Netflix: 56 horas</span></div>
       <div class="cifra"><span class="numero">22 h</span><span class="que">mi hora favorita para mirar</span></div>
       <div class="cifra"><span class="numero">86 %</span><span class="que">lo miré en la tele</span></div>
@@ -73,39 +73,38 @@
 
   <section id="series">
     <span class="herramienta">Flourish</span>
-    <h2>¿Qué series me comí este año?</h2>
+    <h2>¿Qué géneros me acompañaron en 2026?</h2>
     <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
-    <!-- Pegá acá el embed de Flourish (Export & publish → Embed). Ejemplo:
-    <div class="flourish-embed flourish-chart" data-src="visualisation/NUMERO"></div>
-    <script src="https://public.flourish.studio/resources/embed.js"></script>
-    -->
-    <div class="grafico-pendiente">Gráfico de Flourish: bar chart race de horas por serie</div>
+    <div class="grafico">
+      <div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31166986"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31166986/thumbnail" width="100%" alt="Bar chart race: horas acumuladas por género en 2026"></noscript></div>
+    </div>
   </section>
 
   <section id="horarios">
     <span class="herramienta">Datawrapper</span>
     <h2>¿A qué hora miro Netflix?</h2>
     <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
-    <!-- Pegá acá el embed de Datawrapper (Publish → Embed with iframe → copiar el código "responsive"). -->
-    <div class="grafico-pendiente">Gráfico de Datawrapper: mapa de calor de hora × día de la semana</div>
+    <div class="grafico">
+      <iframe title="¿A qué hora miro Netflix?" aria-label="Table" id="datawrapper-chart-EZkN8" src="https://datawrapper.dwcdn.net/EZkN8/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="900" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+    </div>
   </section>
 
-  <section id="pantallas">
+  <section id="cuando">
     <span class="herramienta">RAWGraphs</span>
-    <h2>¿En qué pantalla miro cada cosa?</h2>
+    <h2>¿Cuándo vi cada serie: de un tirón o de a poco?</h2>
     <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
-    <!-- RAWGraphs no tiene embed: exportá el gráfico como SVG, guardalo en esta carpeta y usá:
-    <div class="grafico"><object type="image/svg+xml" data="pantallas.svg" width="100%"></object></div>
-    -->
-    <div class="grafico-pendiente">Gráfico de RAWGraphs: sankey de pantalla → serie</div>
+    <!-- RAWGraphs no tiene embed: es el SVG exportado, con la paleta del sitio -->
+    <div class="grafico"><img src="series-gantt.svg" width="860" alt="Gantt: del primer al último día que vi cada serie en 2026" style="display:block; width:100%; height:auto;"></div>
   </section>
 
   <section id="maratones">
     <span class="herramienta">Tableau Public</span>
     <h2>¿Hago maratones?</h2>
     <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
-    <!-- Pegá acá el embed de Tableau Public (botón Compartir → copiar "Código de inserción"). -->
-    <div class="grafico-pendiente">Tablero de Tableau Public: maratones por día</div>
+    <div class="grafico">
+      <tableau-viz src="https://public.tableau.com/views/NetflixWrapped2026-Maratones/Dashboard1" width="100%" height="800" toolbar="hidden" hide-tabs></tableau-viz>
+      <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+    </div>
   </section>
 
   <section id="conclusiones">

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 644" width="860" height="644" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="Gantt: del primer al último día que vi cada serie en 2026">
+<rect width="860" height="644" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="700" fill="#191919">¿Cuándo vi cada serie: de un tirón o de a poco?</text>
+<text x="20" y="60" font-size="13" fill="#666666">Cada barra va del primer al último día que vi la serie en 2026. Series con 5 capítulos o más.</text>
+<rect x="20" y="80" width="12" height="12" rx="2" fill="#E50914"/>
+<text x="37" y="90" font-size="12" fill="#191919">Comedia</text>
+<rect x="101.19999999999999" y="80" width="12" height="12" rx="2" fill="#f2a600"/>
+<text x="118.19999999999999" y="90" font-size="12" fill="#191919">De época</text>
+<rect x="189.0" y="80" width="12" height="12" rx="2" fill="#ee7fac"/>
+<text x="206.0" y="90" font-size="12" fill="#191919">Romance</text>
+<rect x="270.2" y="80" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="287.2" y="90" font-size="12" fill="#191919">Reality</text>
+<rect x="351.4" y="80" width="12" height="12" rx="2" fill="#008a17"/>
+<text x="368.4" y="90" font-size="12" fill="#191919">Drama</text>
+<rect x="419.4" y="80" width="12" height="12" rx="2" fill="#6a4ce2"/>
+<text x="436.4" y="90" font-size="12" fill="#191919">Policial y thriller</text>
+<rect x="579.8" y="80" width="12" height="12" rx="2" fill="#8c8c8c"/>
+<text x="596.8" y="90" font-size="12" fill="#191919">Otros</text>
+<line x1="210.0" y1="120" x2="210.0" y2="608" stroke="#e7e7e7"/>
+<text x="236.8" y="628" font-size="11" fill="#666666" text-anchor="middle">ene</text>
+<line x1="263.6" y1="120" x2="263.6" y2="608" stroke="#e7e7e7"/>
+<text x="287.7" y="628" font-size="11" fill="#666666" text-anchor="middle">feb</text>
+<line x1="311.9" y1="120" x2="311.9" y2="608" stroke="#e7e7e7"/>
+<text x="338.7" y="628" font-size="11" fill="#666666" text-anchor="middle">mar</text>
+<line x1="365.5" y1="120" x2="365.5" y2="608" stroke="#e7e7e7"/>
+<text x="391.4" y="628" font-size="11" fill="#666666" text-anchor="middle">abr</text>
+<line x1="417.3" y1="120" x2="417.3" y2="608" stroke="#e7e7e7"/>
+<text x="444.1" y="628" font-size="11" fill="#666666" text-anchor="middle">may</text>
+<line x1="470.9" y1="120" x2="470.9" y2="608" stroke="#e7e7e7"/>
+<text x="496.9" y="628" font-size="11" fill="#666666" text-anchor="middle">jun</text>
+<line x1="522.8" y1="120" x2="522.8" y2="608" stroke="#e7e7e7"/>
+<text x="549.1" y="628" font-size="11" fill="#666666" text-anchor="middle">jul</text>
+<line x1="575.5" y1="120" x2="575.5" y2="608" stroke="#e7e7e7"/>
+<text x="602.3" y="628" font-size="11" fill="#666666" text-anchor="middle">ago</text>
+<line x1="629.1" y1="120" x2="629.1" y2="608" stroke="#e7e7e7"/>
+<text x="655.0" y="628" font-size="11" fill="#666666" text-anchor="middle">sep</text>
+<line x1="680.9" y1="120" x2="680.9" y2="608" stroke="#e7e7e7"/>
+<text x="707.7" y="628" font-size="11" fill="#666666" text-anchor="middle">oct</text>
+<line x1="734.6" y1="120" x2="734.6" y2="608" stroke="#e7e7e7"/>
+<text x="760.5" y="628" font-size="11" fill="#666666" text-anchor="middle">nov</text>
+<line x1="786.4" y1="120" x2="786.4" y2="608" stroke="#e7e7e7"/>
+<text x="813.2" y="628" font-size="11" fill="#666666" text-anchor="middle">dic</text>
+<line x1="840.0" y1="120" x2="840.0" y2="608" stroke="#e7e7e7"/>
+<text x="200" y="140.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Outlander</text>
+<rect x="244.9" y="132" width="8.0" height="16" rx="3" fill="#f2a600"><title>Outlander · De época</title></rect>
+<text x="200" y="164.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Bridgerton</text>
+<rect x="260.0" y="156" width="53.6" height="16" rx="3" fill="#f2a600"><title>Bridgerton · De época</title></rect>
+<text x="200" y="188.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Love Life</text>
+<rect x="298.5" y="180" width="4.0" height="16" rx="3" fill="#ee7fac"><title>Love Life · Romance</title></rect>
+<text x="200" y="212.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Love Is Blind</text>
+<rect x="299.4" y="204" width="33.1" height="16" rx="3" fill="#257de0"><title>Love Is Blind · Reality</title></rect>
+<text x="200" y="236.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Rick and Morty</text>
+<rect x="346.7" y="228" width="9.8" height="16" rx="3" fill="#8c8c8c"><title>Rick and Morty · Animación</title></rect>
+<text x="200" y="260.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Heartbreak High</text>
+<rect x="358.3" y="252" width="5.4" height="16" rx="3" fill="#008a17"><title>Heartbreak High · Drama</title></rect>
+<text x="200" y="284.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">How To Get To Heaven From Belfast</text>
+<rect x="391.4" y="276" width="24.1" height="16" rx="3" fill="#E50914"><title>How To Get To Heaven From Belfast · Comedia</title></rect>
+<text x="200" y="308.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Envious</text>
+<rect x="415.5" y="300" width="7.1" height="16" rx="3" fill="#E50914"><title>Envious · Comedia</title></rect>
+<text x="200" y="332.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">BEEF</text>
+<rect x="419.1" y="324" width="6.3" height="16" rx="3" fill="#E50914"><title>BEEF · Comedia</title></rect>
+<text x="200" y="356.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Unchosen</text>
+<rect x="425.4" y="348" width="4.0" height="16" rx="3" fill="#6a4ce2"><title>Unchosen · Policial y thriller</title></rect>
+<text x="200" y="380.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">The Four Seasons</text>
+<rect x="496.9" y="372" width="4.5" height="16" rx="3" fill="#E50914"><title>The Four Seasons · Comedia</title></rect>
+<text x="200" y="404.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Community</text>
+<rect x="577.3" y="396" width="4.0" height="16" rx="3" fill="#E50914"><title>Community · Comedia</title></rect>
+<text x="200" y="428.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Love Is Blind: Argentina</text>
+<rect x="582.6" y="420" width="20.6" height="16" rx="3" fill="#257de0"><title>Love Is Blind: Argentina · Reality</title></rect>
+<text x="200" y="452.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Moria</text>
+<rect x="598.7" y="444" width="4.0" height="16" rx="3" fill="#008a17"><title>Moria · Drama</title></rect>
+<text x="200" y="476.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Death Inc.</text>
+<rect x="612.1" y="468" width="4.0" height="16" rx="3" fill="#E50914"><title>Death Inc. · Comedia</title></rect>
+<text x="200" y="500.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">East of Eden</text>
+<rect x="705.1" y="492" width="5.4" height="16" rx="3" fill="#f2a600"><title>East of Eden · De época</title></rect>
+<text x="200" y="524.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Nobody Wants This</text>
+<rect x="717.6" y="516" width="22.3" height="16" rx="3" fill="#ee7fac"><title>Nobody Wants This · Romance</title></rect>
+<text x="200" y="548.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">Black Doves</text>
+<rect x="748.9" y="540" width="13.4" height="16" rx="3" fill="#6a4ce2"><title>Black Doves · Policial y thriller</title></rect>
+<text x="200" y="572.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">The Body</text>
+<rect x="760.5" y="564" width="8.9" height="16" rx="3" fill="#008a17"><title>The Body · Drama</title></rect>
+<text x="200" y="596.0" font-size="12" fill="#191919" text-anchor="end" dominant-baseline="middle">The Empress</text>
+<rect x="774.8" y="588" width="18.8" height="16" rx="3" fill="#f2a600"><title>The Empress · De época</title></rect>
+</svg>

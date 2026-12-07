@@ -1,0 +1,355 @@
+fecha,hora_inicio,dia,hora,mes,titulo,serie,tipo,genero,pantalla,minutos,horas,autoplay
+2026-01-09,13:17,Viernes,13,Enero,The Book of Life,The Book of Life,Película,Animación,TV,28.5,0.47,No
+2026-01-09,13:47,Viernes,13,Enero,The Book of Life,The Book of Life,Película,Animación,TV,12.5,0.21,No
+2026-01-09,22:09,Viernes,22,Enero,The Book of Life,The Book of Life,Película,Animación,TV,40.5,0.68,Sí
+2026-01-10,07:38,Sábado,7,Enero,"Time Flies: Season 1: Today, I’m starting over (Episode 1)",Time Flies,Serie,Comedia,TV,30.0,0.5,No
+2026-01-10,08:09,Sábado,8,Enero,Time Flies: Season 1: The Price of Poison (Episode 2),Time Flies,Serie,Comedia,TV,24.8,0.41,No
+2026-01-10,09:14,Sábado,9,Enero,Time Flies: Season 1: The Price of Poison (Episode 2),Time Flies,Serie,Comedia,TV,7.4,0.12,Sí
+2026-01-10,09:22,Sábado,9,Enero,Time Flies: Season 1: Life Goes On (Episode 3),Time Flies,Serie,Comedia,TV,34.5,0.58,No
+2026-01-10,20:18,Sábado,20,Enero,TURN: Washington's Spies: Season 2: The Prodigal (Episode 9),TURN: Washington's Spies,Serie,De época,TV,29.9,0.5,Sí
+2026-01-11,22:46,Domingo,22,Enero,TURN: Washington's Spies: Season 2: The Prodigal (Episode 9),TURN: Washington's Spies,Serie,De época,TV,7.7,0.13,Sí
+2026-01-11,22:54,Domingo,22,Enero,"TURN: Washington's Spies: Season 2: Gunpowder, Treason, and Plot (Episode 10)",TURN: Washington's Spies,Serie,De época,TV,46.0,0.77,Sí
+2026-01-11,23:40,Domingo,23,Enero,TURN: Washington's Spies: Season 3: Valediction (Episode 1),TURN: Washington's Spies,Serie,De época,TV,20.9,0.35,No
+2026-01-21,23:42,Miércoles,23,Enero,Outlander: Season 7: Turning Points (Episode 8),Outlander,Serie,De época,TV,3.9,0.07,No
+2026-01-21,23:47,Miércoles,23,Enero,Outlander: Season 7: Unfinished Business (Episode 9),Outlander,Serie,De época,TV,56.2,0.94,No
+2026-01-22,00:43,Jueves,0,Enero,Outlander: Season 7: Brotherly Love (Episode 10),Outlander,Serie,De época,TV,56.0,0.93,No
+2026-01-22,10:42,Jueves,10,Enero,Outlander: Season 7: A Hundredweight of Stones (Episode 11),Outlander,Serie,De época,TV,4.7,0.08,No
+2026-01-22,11:00,Jueves,11,Enero,Outlander: Season 7: A Hundredweight of Stones (Episode 11),Outlander,Serie,De época,TV,18.8,0.31,No
+2026-01-22,14:00,Jueves,14,Enero,Outlander: Season 7: A Hundredweight of Stones (Episode 11),Outlander,Serie,De época,TV,36.4,0.61,No
+2026-01-22,14:36,Jueves,14,Enero,Outlander: Season 7: Carnal Knowledge (Episode 12),Outlander,Serie,De época,TV,59.4,0.99,Sí
+2026-01-23,14:09,Viernes,14,Enero,"Outlander: Season 7: Hello, Goodbye (Episode 13)",Outlander,Serie,De época,TV,15.5,0.26,No
+2026-01-24,00:45,Sábado,0,Enero,"Outlander: Season 7: Hello, Goodbye (Episode 13)",Outlander,Serie,De época,iPhone,36.3,0.6,No
+2026-01-24,15:21,Sábado,15,Enero,Outlander: Season 7: Ye Dinna Get Used To It (Episode 14),Outlander,Serie,De época,TV,16.1,0.27,No
+2026-01-24,15:42,Sábado,15,Enero,Outlander: Season 7: Ye Dinna Get Used To It (Episode 14),Outlander,Serie,De época,TV,40.9,0.68,No
+2026-01-24,16:23,Sábado,16,Enero,Outlander: Season 7: Written In My Own Heart's Blood (Episode 15),Outlander,Serie,De época,TV,55.0,0.92,No
+2026-01-24,17:18,Sábado,17,Enero,Outlander: Season 7: A Hundred Thousand Angels (Episode 16),Outlander,Serie,De época,TV,3.7,0.06,No
+2026-01-25,21:37,Domingo,21,Enero,Outlander: Season 7: A Hundred Thousand Angels (Episode 16),Outlander,Serie,De época,TV,56.4,0.94,No
+2026-01-26,16:57,Lunes,16,Enero,Agatha Christie's Seven Dials: Season 1: Bundle of Love (Episode 1),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,27.9,0.46,No
+2026-01-26,17:59,Lunes,17,Enero,Agatha Christie's Seven Dials: Season 1: Bundle of Love (Episode 1),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,13.9,0.23,No
+2026-01-27,18:26,Martes,18,Enero,Agatha Christie's Seven Dials: Season 1: Bundle of Love (Episode 1),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,14.2,0.24,No
+2026-01-27,21:56,Martes,21,Enero,Agatha Christie's Seven Dials: Season 1: Battle Commences (Episode 2),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,8.0,0.13,No
+2026-01-28,11:04,Miércoles,11,Enero,Agatha Christie's Seven Dials: Season 1: Battle Commences (Episode 2),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,22.9,0.38,No
+2026-01-29,18:10,Jueves,18,Enero,Agatha Christie's Seven Dials: Season 1: Battle Commences (Episode 2),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,18.9,0.32,Sí
+2026-01-29,18:29,Jueves,18,Enero,Agatha Christie's Seven Dials: Season 1: The Finger Points (Episode 3),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,14.9,0.25,No
+2026-01-30,10:48,Viernes,10,Enero,Agatha Christie's Seven Dials: Season 1: The Finger Points (Episode 3),Agatha Christie's Seven Dials,Serie,Policial y thriller,TV,37.3,0.62,No
+2026-01-30,13:06,Viernes,13,Enero,Bridgerton: Season 4: The Waltz (Episode 1),Bridgerton,Serie,De época,TV,17.6,0.29,No
+2026-01-31,13:43,Sábado,13,Enero,Bridgerton: Season 4: The Waltz (Episode 1),Bridgerton,Serie,De época,TV,42.0,0.7,No
+2026-01-31,14:25,Sábado,14,Enero,Bridgerton: Season 4: Time Transfixed (Episode 2),Bridgerton,Serie,De época,TV,64.7,1.08,Sí
+2026-01-31,15:30,Sábado,15,Enero,Bridgerton: Season 4: The Field Next to the Other Road (Episode 3),Bridgerton,Serie,De época,TV,23.9,0.4,No
+2026-01-31,16:09,Sábado,16,Enero,Bridgerton: Season 4: The Field Next to the Other Road (Episode 3),Bridgerton,Serie,De época,TV,42.5,0.71,No
+2026-01-31,23:21,Sábado,23,Enero,Bridgerton: Season 4: An Offer From a Gentleman (Episode 4),Bridgerton,Serie,De época,TV,59.1,0.98,No
+2026-02-05,11:25,Jueves,11,Febrero,Finding Her Edge: Season 1: Pushing Off (Episode 1),Finding Her Edge,Serie,Romance,TV,39.0,0.65,No
+2026-02-05,13:41,Jueves,13,Febrero,Finding Her Edge: Season 1: Pushing Off (Episode 1),Finding Her Edge,Serie,Romance,TV,2.0,0.03,No
+2026-02-05,13:44,Jueves,13,Febrero,Finding Her Edge: Season 1: Shoot the Duck (Episode 2),Finding Her Edge,Serie,Romance,TV,36.9,0.62,No
+2026-02-08,12:41,Domingo,12,Febrero,Finding Her Edge: Season 1: Shoot the Duck (Episode 2),Finding Her Edge,Serie,Romance,TV,7.9,0.13,Sí
+2026-02-08,12:49,Domingo,12,Febrero,Finding Her Edge: Season 1: Inside Edge (Episode 3),Finding Her Edge,Serie,Romance,TV,3.2,0.05,No
+2026-02-08,13:15,Domingo,13,Febrero,Finding Her Edge: Season 1: Inside Edge (Episode 3),Finding Her Edge,Serie,Romance,TV,7.8,0.13,No
+2026-02-20,21:02,Viernes,21,Febrero,Reality Check: Inside America's Next Top Model: Season 1: On Top (Episode 1),Reality Check: Inside America's Next Top Model,Serie,Documental,TV,57.7,0.96,No
+2026-02-20,22:04,Viernes,22,Febrero,Reality Check: Inside America's Next Top Model: Season 1: Still in the Running (Episode 2),Reality Check: Inside America's Next Top Model,Serie,Documental,TV,52.0,0.87,No
+2026-02-20,22:59,Viernes,22,Febrero,Reality Check: Inside America's Next Top Model: Season 1: Rooting for You (Episode 3),Reality Check: Inside America's Next Top Model,Serie,Documental,TV,36.5,0.61,No
+2026-02-20,23:49,Viernes,23,Febrero,Reality Check: Inside America's Next Top Model: Season 1: Rooting for You (Episode 3),Reality Check: Inside America's Next Top Model,Serie,Documental,TV,17.9,0.3,No
+2026-02-21,01:27,Sábado,1,Febrero,Love Life: Season 2: Mia Hines (Episode 1),Love Life,Serie,Romance,TV,34.1,0.57,No
+2026-02-21,02:02,Sábado,2,Febrero,Love Life: Season 1: Augie Jeong (Episode 1),Love Life,Serie,Romance,TV,29.8,0.5,No
+2026-02-21,13:26,Sábado,13,Febrero,Love Life: Season 1: Bradley Field (Episode 2),Love Life,Serie,Romance,TV,33.6,0.56,No
+2026-02-21,14:00,Sábado,14,Febrero,Love Life: Season 1: Danny Two Phones (Episode 3),Love Life,Serie,Romance,TV,26.5,0.44,No
+2026-02-21,14:26,Sábado,14,Febrero,Love Life: Season 1: Magnus Lund (Episode 4),Love Life,Serie,Romance,TV,31.1,0.52,No
+2026-02-21,15:03,Sábado,15,Febrero,Love Life: Season 1: Luke Ducharme (Episode 5),Love Life,Serie,Romance,TV,27.4,0.46,No
+2026-02-21,15:31,Sábado,15,Febrero,Love Life: Season 1: Magnus Lund Part II (Episode 6),Love Life,Serie,Romance,TV,32.8,0.55,No
+2026-02-21,16:03,Sábado,16,Febrero,Love Life: Season 1: Claudia Hoffman (Episode 7),Love Life,Serie,Romance,TV,29.4,0.49,No
+2026-02-21,16:33,Sábado,16,Febrero,Love Life: Season 1: Sara Yang (Episode 8),Love Life,Serie,Romance,TV,28.7,0.48,No
+2026-02-21,17:01,Sábado,17,Febrero,Love Life: Season 1: Augie Again (Episode 9),Love Life,Serie,Romance,TV,25.3,0.42,No
+2026-02-21,17:27,Sábado,17,Febrero,Love Life: Season 1: The Person (Episode 10),Love Life,Serie,Romance,TV,35.7,0.59,No
+2026-02-21,20:11,Sábado,20,Febrero,Love Life: Season 2: Paloma (Episode 2),Love Life,Serie,Romance,TV,24.5,0.41,No
+2026-02-21,20:42,Sábado,20,Febrero,Love Life: Season 2: Paloma (Episode 2),Love Life,Serie,Romance,TV,4.9,0.08,No
+2026-02-21,20:47,Sábado,20,Febrero,Love Life: Season 2: Destiny Mathis (Episode 3),Love Life,Serie,Romance,TV,22.5,0.38,No
+2026-02-21,21:33,Sábado,21,Febrero,Love Life: Season 2: Destiny Mathis (Episode 3),Love Life,Serie,Romance,TV,4.2,0.07,No
+2026-02-21,21:38,Sábado,21,Febrero,Love Life: Season 2: Ola Adebayo (Episode 4),Love Life,Serie,Romance,TV,31.4,0.52,Sí
+2026-02-21,22:09,Sábado,22,Febrero,Love Life: Season 2: Becca Evans (Episode 5),Love Life,Serie,Romance,TV,24.4,0.41,No
+2026-02-21,22:34,Sábado,22,Febrero,Love Life: Season 2: Becca Evans Part II (Episode 6),Love Life,Serie,Romance,TV,27.1,0.45,Sí
+2026-02-21,23:10,Sábado,23,Febrero,Love Life: Season 2: Suzanné Haywards and Leon Hines (Episode 7),Love Life,Serie,Romance,TV,29.1,0.48,No
+2026-02-22,00:18,Domingo,0,Febrero,Love Life: Season 2: Yogi and Kian (Episode 8),Love Life,Serie,Romance,TV,29.1,0.48,No
+2026-02-22,00:48,Domingo,0,Febrero,Love Life: Season 2: Marcus Watkins (Episode 9),Love Life,Serie,Romance,TV,24.4,0.41,Sí
+2026-02-22,01:12,Domingo,1,Febrero,Love Life: Season 2: Epilogue (Episode 10),Love Life,Serie,Romance,TV,28.9,0.48,No
+2026-02-22,11:42,Domingo,11,Febrero,"Love Is Blind: S10: Ohio: Honey, I’m Home (Episode 1)",Love Is Blind,Serie,Reality,TV,30.2,0.5,Sí
+2026-02-22,12:20,Domingo,12,Febrero,"Love Is Blind: S10: Ohio: Honey, I’m Home (Episode 1)",Love Is Blind,Serie,Reality,TV,31.2,0.52,No
+2026-02-22,12:53,Domingo,12,Febrero,Love Is Blind: S10: Ohio: A Sticky Situation (Episode 2),Love Is Blind,Serie,Reality,TV,18.6,0.31,Sí
+2026-02-23,12:56,Lunes,12,Febrero,Love Is Blind: S10: Ohio: A Sticky Situation (Episode 2),Love Is Blind,Serie,Reality,TV,39.5,0.66,No
+2026-02-23,15:22,Lunes,15,Febrero,"Love Is Blind: S10: Ohio: Um, Redo! (Episode 3)",Love Is Blind,Serie,Reality,TV,58.6,0.98,No
+2026-02-23,16:20,Lunes,16,Febrero,Love Is Blind: S10: Ohio: Stage Five Clinger (Episode 4),Love Is Blind,Serie,Reality,TV,55.2,0.92,No
+2026-02-23,17:16,Lunes,17,Febrero,Love Is Blind: S10: Ohio: Where the Hell is My Husband? (Episode 5),Love Is Blind,Serie,Reality,TV,4.0,0.07,No
+2026-02-24,00:02,Martes,0,Febrero,In the Mud: Season 2: Episode 1 (Episode 1),In the Mud,Serie,Policial y thriller,TV,13.2,0.22,No
+2026-02-24,21:56,Martes,21,Febrero,Love Is Blind: S10: Ohio: Where the Hell is My Husband? (Episode 5),Love Is Blind,Serie,Reality,TV,44.4,0.74,No
+2026-02-24,22:41,Martes,22,Febrero,Love Is Blind: S10: Ohio: Never Have I Ever (Episode 6),Love Is Blind,Serie,Reality,TV,56.0,0.93,Sí
+2026-02-25,11:09,Miércoles,11,Febrero,Love Is Blind: S10: Ohio: Moving In and Unpacking Baggage (Episode 7),Love Is Blind,Serie,Reality,TV,34.4,0.57,No
+2026-02-25,14:17,Miércoles,14,Febrero,Love Is Blind: S10: Ohio: Moving In and Unpacking Baggage (Episode 7),Love Is Blind,Serie,Reality,TV,8.0,0.13,Sí
+2026-02-25,14:39,Miércoles,14,Febrero,Love Is Blind: S10: Ohio: Moving In and Unpacking Baggage (Episode 7),Love Is Blind,Serie,Reality,TV,12.5,0.21,No
+2026-02-25,14:51,Miércoles,14,Febrero,Love Is Blind: S10: Ohio: A Snake in the Grass (Episode 8),Love Is Blind,Serie,Reality,TV,52.1,0.87,Sí
+2026-02-25,15:46,Miércoles,15,Febrero,Love Is Blind: S10: Ohio: I’m Just Being Honest (Episode 9),Love Is Blind,Serie,Reality,TV,3.3,0.05,No
+2026-02-26,10:35,Jueves,10,Febrero,Love Is Blind: S10: Ohio: I’m Just Being Honest (Episode 9),Love Is Blind,Serie,Reality,TV,68.1,1.13,No
+2026-02-27,17:14,Viernes,17,Febrero,Love Is Blind: S10: Ohio: Vanishing Mode (Episode 10),Love Is Blind,Serie,Reality,TV,5.5,0.09,No
+2026-02-28,11:44,Sábado,11,Febrero,Love Is Blind: S10: Ohio: Vanishing Mode (Episode 10),Love Is Blind,Serie,Reality,TV,46.6,0.78,No
+2026-02-28,12:30,Sábado,12,Febrero,Love Is Blind: S10: Ohio: See Where the Chips Fall (Episode 11),Love Is Blind,Serie,Reality,TV,64.8,1.08,No
+2026-02-28,22:11,Sábado,22,Febrero,Bridgerton: Season 4: Yes or No (Episode 5),Bridgerton,Serie,De época,TV,60.6,1.01,No
+2026-02-28,23:12,Sábado,23,Febrero,Bridgerton: Season 4: The Passing Winter (Episode 6),Bridgerton,Serie,De época,TV,63.1,1.05,No
+2026-03-01,00:15,Domingo,0,Marzo,Bridgerton: Season 4: The Beyond (Episode 7),Bridgerton,Serie,De época,TV,63.2,1.05,No
+2026-03-01,01:19,Domingo,1,Marzo,Bridgerton: Season 4: Dance in the Country (Episode 8),Bridgerton,Serie,De época,TV,63.4,1.06,No
+2026-03-08,11:10,Domingo,11,Marzo,Love Is Blind: S10: Ohio: Head vs. Heart (Episode 12),Love Is Blind,Serie,Reality,TV,47.0,0.78,No
+2026-03-08,12:13,Domingo,12,Marzo,Love Is Blind: S10: Ohio: Head vs. Heart (Episode 12),Love Is Blind,Serie,Reality,TV,21.4,0.36,No
+2026-03-08,13:02,Domingo,13,Marzo,Love Is Blind: S10: Ohio: Head vs. Heart (Episode 12),Love Is Blind,Serie,Reality,TV,10.2,0.17,No
+2026-03-12,14:36,Jueves,14,Marzo,Love Is Blind: S10: Ohio: The Reunion (Episode 13),Love Is Blind,Serie,Reality,TV,89.4,1.49,No
+2026-03-21,17:30,Sábado,17,Marzo,Rick and Morty: Season 7: Unmortricken (Episode 5),Rick and Morty,Serie,Animación,TV,23.1,0.38,No
+2026-03-21,18:13,Sábado,18,Marzo,Rick and Morty: Season 7: Rickfending Your Mort (Episode 6),Rick and Morty,Serie,Animación,TV,22.1,0.37,No
+2026-03-21,18:35,Sábado,18,Marzo,Rick and Morty: Season 7: Wet Kuat Amortican Summer (Episode 7),Rick and Morty,Serie,Animación,TV,24.6,0.41,Sí
+2026-03-21,19:05,Sábado,19,Marzo,Rick and Morty: Season 7: Rise of the Numbericons: The Movie (Episode 8),Rick and Morty,Serie,Animación,TV,22.5,0.38,No
+2026-03-23,23:58,Lunes,23,Marzo,Vladimir: Limited Series: We Have Always Lived in the Castle (Episode 1),Vladimir,Serie,Drama,TV,9.1,0.15,No
+2026-03-26,10:03,Jueves,10,Marzo,"Rick and Morty: Season 8: The Rick, The Mort & The Ugly (Episode 3)",Rick and Morty,Serie,Animación,TV,22.2,0.37,No
+2026-03-26,10:25,Jueves,10,Marzo,Rick and Morty: Season 8: The Last Temptation of Jerry (Episode 4),Rick and Morty,Serie,Animación,TV,23.6,0.39,Sí
+2026-03-26,10:50,Jueves,10,Marzo,Rick and Morty: Season 8: Cryo Mort a Rickver (Episode 5),Rick and Morty,Serie,Animación,TV,23.4,0.39,Sí
+2026-03-28,22:25,Sábado,22,Marzo,Heartbreak High: Season 3: Operation Headjob (Episode 1),Heartbreak High,Serie,Drama,TV,48.2,0.8,No
+2026-03-28,23:16,Sábado,23,Marzo,Heartbreak High: Season 3: Somebody Nose (Episode 2),Heartbreak High,Serie,Drama,TV,2.2,0.04,No
+2026-03-28,23:45,Sábado,23,Marzo,Heartbreak High: Season 3: Somebody Nose (Episode 2),Heartbreak High,Serie,Drama,TV,17.1,0.28,No
+2026-03-29,00:21,Domingo,0,Marzo,Heartbreak High: Season 3: Somebody Nose (Episode 2),Heartbreak High,Serie,Drama,TV,14.9,0.25,No
+2026-03-29,12:36,Domingo,12,Marzo,Heartbreak High: Season 3: Somebody Nose (Episode 2),Heartbreak High,Serie,Drama,TV,9.3,0.16,No
+2026-03-29,12:45,Domingo,12,Marzo,Heartbreak High: Season 3: The Root Room (Episode 3),Heartbreak High,Serie,Drama,TV,10.4,0.17,No
+2026-03-29,14:23,Domingo,14,Marzo,Heartbreak High: Season 3: The Root Room (Episode 3),Heartbreak High,Serie,Drama,TV,15.2,0.25,No
+2026-03-29,14:50,Domingo,14,Marzo,Heartbreak High: Season 3: The Root Room (Episode 3),Heartbreak High,Serie,Drama,TV,23.4,0.39,No
+2026-03-29,15:35,Domingo,15,Marzo,Heartbreak High: Season 3: A Constitution for Cucking (Episode 4),Heartbreak High,Serie,Drama,TV,43.1,0.72,No
+2026-03-29,20:56,Domingo,20,Marzo,Heartbreak High: Season 3: A Good Egg (Episode 5),Heartbreak High,Serie,Drama,TV,47.2,0.79,No
+2026-03-30,19:21,Lunes,19,Marzo,"Heartbreak High: Season 3: Cuckoo, B****es! (Episode 6)",Heartbreak High,Serie,Drama,TV,20.9,0.35,No
+2026-03-30,20:55,Lunes,20,Marzo,"Heartbreak High: Season 3: Cuckoo, B****es! (Episode 6)",Heartbreak High,Serie,Drama,TV,24.4,0.41,No
+2026-03-30,21:19,Lunes,21,Marzo,Heartbreak High: Season 3: For Whom the Hartley Bell Tolls (Episode 7),Heartbreak High,Serie,Drama,TV,33.0,0.55,No
+2026-03-30,22:02,Lunes,22,Marzo,Heartbreak High: Season 3: For Whom the Hartley Bell Tolls (Episode 7),Heartbreak High,Serie,Drama,TV,12.8,0.21,No
+2026-03-30,22:15,Lunes,22,Marzo,Heartbreak High: Season 3: Destined (Episode 8),Heartbreak High,Serie,Drama,TV,47.1,0.78,No
+2026-04-07,19:22,Martes,19,Abril,Ripple: Season 1: A Stone's Throw (Episode 1),Ripple,Serie,Drama,TV,41.5,0.69,No
+2026-04-07,20:06,Martes,20,Abril,"Ripple: Season 1: Drip, Drip, Drip (Episode 2)",Ripple,Serie,Drama,TV,16.4,0.27,Sí
+2026-04-15,23:43,Miércoles,23,Abril,Reality Check: Inside America's Next Top Model: Season 1: On Top (Episode 1),Reality Check: Inside America's Next Top Model,Serie,Documental,iPad,54.3,0.91,No
+2026-04-16,15:38,Jueves,15,Abril,Reality Check: Inside America's Next Top Model: Season 1: On Top (Episode 1),Reality Check: Inside America's Next Top Model,Serie,Documental,iPad,3.4,0.06,No
+2026-04-16,15:40,Jueves,15,Abril,Reality Check: Inside America's Next Top Model: Season 1: Still in the Running (Episode 2),Reality Check: Inside America's Next Top Model,Serie,Documental,iPad,48.3,0.81,No
+2026-04-16,16:29,Jueves,16,Abril,Reality Check: Inside America's Next Top Model: Season 1: Rooting for You (Episode 3),Reality Check: Inside America's Next Top Model,Serie,Documental,iPad,44.8,0.75,Sí
+2026-04-16,23:04,Jueves,23,Abril,How To Get To Heaven From Belfast: Season 1: The Wake (Episode 1),How To Get To Heaven From Belfast,Serie,Comedia,TV,25.1,0.42,No
+2026-04-16,23:36,Jueves,23,Abril,How To Get To Heaven From Belfast: Season 1: The Wake (Episode 1),How To Get To Heaven From Belfast,Serie,Comedia,TV,19.3,0.32,No
+2026-04-17,23:13,Viernes,23,Abril,How To Get To Heaven From Belfast: Season 1: The Secret (Episode 2),How To Get To Heaven From Belfast,Serie,Comedia,TV,48.0,0.8,No
+2026-04-18,00:07,Sábado,0,Abril,How To Get To Heaven From Belfast: Season 1: The Ghost (Episode 3),How To Get To Heaven From Belfast,Serie,Comedia,TV,4.6,0.08,Sí
+2026-04-18,00:17,Sábado,0,Abril,How To Get To Heaven From Belfast: Season 1: The Ghost (Episode 3),How To Get To Heaven From Belfast,Serie,Comedia,TV,4.3,0.07,No
+2026-04-20,22:39,Lunes,22,Abril,How To Get To Heaven From Belfast: Season 1: The Ghost (Episode 3),How To Get To Heaven From Belfast,Serie,Comedia,TV,11.4,0.19,No
+2026-04-21,13:08,Martes,13,Abril,How To Get To Heaven From Belfast: Season 1: The Ghost (Episode 3),How To Get To Heaven From Belfast,Serie,Comedia,TV,31.2,0.52,Sí
+2026-04-21,22:15,Martes,22,Abril,How To Get To Heaven From Belfast: Season 1: The Girl From Sagres (Episode 4),How To Get To Heaven From Belfast,Serie,Comedia,TV,9.8,0.16,No
+2026-04-21,22:43,Martes,22,Abril,How To Get To Heaven From Belfast: Season 1: The Girl From Sagres (Episode 4),How To Get To Heaven From Belfast,Serie,Comedia,TV,38.4,0.64,No
+2026-04-21,23:33,Martes,23,Abril,How To Get To Heaven From Belfast: Season 1: The Box (Episode 5),How To Get To Heaven From Belfast,Serie,Comedia,TV,49.7,0.83,No
+2026-04-22,22:36,Miércoles,22,Abril,How To Get To Heaven From Belfast: Season 1: Separate But Inseparable (Episode 6),How To Get To Heaven From Belfast,Serie,Comedia,TV,51.3,0.86,No
+2026-04-22,23:28,Miércoles,23,Abril,"How To Get To Heaven From Belfast: Season 1: Outlaws, Liars and Fallen Angels (Episode 7)",How To Get To Heaven From Belfast,Serie,Comedia,TV,50.1,0.83,Sí
+2026-04-25,13:29,Sábado,13,Abril,Something Very Bad Is Going to Happen: Season 1: Never Get On One Knee (Episode 1),Something Very Bad Is Going to Happen,Serie,Policial y thriller,TV,23.6,0.39,No
+2026-04-25,14:22,Sábado,14,Abril,People We Meet on Vacation,People We Meet on Vacation,Película,Romance,TV,3.3,0.05,No
+2026-04-25,14:36,Sábado,14,Abril,Chicago,Chicago,Película,Musical y baile,TV,31.4,0.52,No
+2026-04-25,17:13,Sábado,17,Abril,You've Got Mail,You've Got Mail,Película,Romance,TV,48.5,0.81,No
+2026-04-25,18:20,Sábado,18,Abril,You've Got Mail,You've Got Mail,Película,Romance,TV,17.9,0.3,No
+2026-04-25,19:32,Sábado,19,Abril,You've Got Mail,You've Got Mail,Película,Romance,TV,49.4,0.82,No
+2026-04-26,17:37,Domingo,17,Abril,Running Point: Season 2: New Coach Who Dis (Episode 1),Running Point,Serie,Comedia,TV,10.6,0.18,No
+2026-04-26,17:50,Domingo,17,Abril,Burlesque,Burlesque,Película,Musical y baile,TV,63.5,1.06,No
+2026-04-26,19:50,Domingo,19,Abril,Burlesque,Burlesque,Película,Musical y baile,TV,50.5,0.84,Sí
+2026-04-26,20:43,Domingo,20,Abril,Step Up,Step Up,Película,Musical y baile,TV,14.8,0.25,No
+2026-04-27,21:41,Lunes,21,Abril,Step Up,Step Up,Película,Musical y baile,TV,103.4,1.72,No
+2026-04-28,23:30,Martes,23,Abril,How To Get To Heaven From Belfast: Season 1: Anagnorisis (Episode 8),How To Get To Heaven From Belfast,Serie,Comedia,TV,35.9,0.6,No
+2026-04-29,00:14,Miércoles,0,Abril,How To Get To Heaven From Belfast: Season 1: Anagnorisis (Episode 8),How To Get To Heaven From Belfast,Serie,Comedia,TV,22.3,0.37,No
+2026-04-30,21:57,Jueves,21,Abril,Envious: Season 4: A Mom on Hold (Episode 1),Envious,Serie,Comedia,TV,9.1,0.15,No
+2026-04-30,23:00,Jueves,23,Abril,Envious: Season 4: A Mom on Hold (Episode 1),Envious,Serie,Comedia,TV,19.3,0.32,No
+2026-04-30,23:20,Jueves,23,Abril,Envious: Season 4: Pack of Three (Episode 2),Envious,Serie,Comedia,TV,26.6,0.44,No
+2026-04-30,23:47,Jueves,23,Abril,Envious: Season 4: The Worst Customer (Episode 3),Envious,Serie,Comedia,TV,24.9,0.41,No
+2026-05-01,00:11,Viernes,0,Mayo,Envious: Season 4: Survival Guide (Episode 4),Envious,Serie,Comedia,TV,23.8,0.4,Sí
+2026-05-02,01:05,Sábado,1,Mayo,BEEF: Season 2: All the Things We’re Never Going to Have (Episode 1),BEEF,Serie,Comedia,TV,39.5,0.66,No
+2026-05-02,19:45,Sábado,19,Mayo,Apex,Apex,Película,Policial y thriller,TV,52.4,0.87,Sí
+2026-05-02,21:03,Sábado,21,Mayo,Apex,Apex,Película,Policial y thriller,TV,37.6,0.63,No
+2026-05-02,22:46,Sábado,22,Mayo,Envious: Season 4: The New Marcela (Episode 5),Envious,Serie,Comedia,iPhone,28.3,0.47,No
+2026-05-02,23:13,Sábado,23,Mayo,Envious: Season 4: Blended Family (Episode 6),Envious,Serie,Comedia,iPhone,23.8,0.4,No
+2026-05-02,23:37,Sábado,23,Mayo,Envious: Season 4: Wake Up Call (Episode 7),Envious,Serie,Comedia,iPhone,22.5,0.38,No
+2026-05-03,00:14,Domingo,0,Mayo,Envious: Season 4: Journey to the Past (Episode 8),Envious,Serie,Comedia,iPhone,6.5,0.11,No
+2026-05-03,00:56,Domingo,0,Mayo,Envious: Season 4: Journey to the Past (Episode 8),Envious,Serie,Comedia,iPhone,13.8,0.23,No
+2026-05-03,01:10,Domingo,1,Mayo,Envious: Season 4: The Champions (Episode 9),Envious,Serie,Comedia,iPhone,22.7,0.38,No
+2026-05-03,01:36,Domingo,1,Mayo,Envious: Season 4: The Real Family (Episode 10),Envious,Serie,Comedia,iPhone,18.0,0.3,Sí
+2026-05-03,21:04,Domingo,21,Mayo,Envious: Season 4: The Real Family (Episode 10),Envious,Serie,Comedia,TV,11.5,0.19,No
+2026-05-04,17:36,Lunes,17,Mayo,30 Rock: Season 1: Pilot (Episode 1),30 Rock,Serie,Comedia,TV,5.8,0.1,No
+2026-05-04,22:04,Lunes,22,Mayo,BEEF: Season 2: A New Starting Point for Further Desires (Episode 2),BEEF,Serie,Comedia,TV,45.4,0.76,Sí
+2026-05-05,20:02,Martes,20,Mayo,BEEF: Season 2: The Increasing Flimsiness of Any Certainties About the Future (Episode 3),BEEF,Serie,Comedia,TV,16.5,0.27,Sí
+2026-05-05,20:37,Martes,20,Mayo,BEEF: Season 2: The Increasing Flimsiness of Any Certainties About the Future (Episode 3),BEEF,Serie,Comedia,TV,34.6,0.58,Sí
+2026-05-05,21:19,Martes,21,Mayo,"BEEF: Season 2: Oh, the Comfort, the Inexpressible Comfort (Episode 4)",BEEF,Serie,Comedia,TV,31.4,0.52,No
+2026-05-05,21:54,Martes,21,Mayo,BEEF: Season 2: I Am Killing My Flesh Without It (Episode 5),BEEF,Serie,Comedia,TV,29.3,0.49,Sí
+2026-05-05,22:31,Martes,22,Mayo,BEEF: Season 2: Those Blue Remembered Hills (Episode 6),BEEF,Serie,Comedia,TV,49.0,0.82,No
+2026-05-06,19:18,Miércoles,19,Mayo,Unchosen: Season 1: Episode 1 (Episode 1),Unchosen,Serie,Policial y thriller,TV,39.9,0.67,No
+2026-05-06,20:00,Miércoles,20,Mayo,Unchosen: Season 1: Episode 2 (Episode 2),Unchosen,Serie,Policial y thriller,TV,28.1,0.47,No
+2026-05-07,18:37,Jueves,18,Mayo,Unchosen: Season 1: Episode 2 (Episode 2),Unchosen,Serie,Policial y thriller,TV,15.7,0.26,Sí
+2026-05-07,18:56,Jueves,18,Mayo,Unchosen: Season 1: Episode 3 (Episode 3),Unchosen,Serie,Policial y thriller,TV,45.6,0.76,Sí
+2026-05-07,20:03,Jueves,20,Mayo,Unchosen: Season 1: Episode 4 (Episode 4),Unchosen,Serie,Policial y thriller,TV,46.9,0.78,Sí
+2026-05-07,20:53,Jueves,20,Mayo,Unchosen: Season 1: Episode 5 (Episode 5),Unchosen,Serie,Policial y thriller,TV,43.5,0.72,Sí
+2026-05-07,23:07,Jueves,23,Mayo,27 Dresses,27 Dresses,Película,Romance,TV,103.8,1.73,Sí
+2026-05-09,00:19,Sábado,0,Mayo,She Came to Me,She Came to Me,Película,Romance,TV,2.9,0.05,No
+2026-05-09,00:43,Sábado,0,Mayo,She Came to Me,She Came to Me,Película,Romance,TV,50.4,0.84,No
+2026-05-09,13:20,Sábado,13,Mayo,She Came to Me,She Came to Me,Película,Romance,TV,45.8,0.76,No
+2026-05-23,20:40,Sábado,20,Mayo,Ladies First,Ladies First,Película,Comedia,TV,84.0,1.4,No
+2026-05-23,23:29,Sábado,23,Mayo,In Her Shoes,In Her Shoes,Película,Comedia,TV,126.3,2.11,No
+2026-05-27,20:31,Miércoles,20,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 1 (Episode 1),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,20.0,0.33,No
+2026-05-27,20:57,Miércoles,20,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 1 (Episode 1),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,29.2,0.49,No
+2026-05-27,21:26,Miércoles,21,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 2 (Episode 2),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,5.8,0.1,No
+2026-05-27,21:32,Miércoles,21,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 2 (Episode 2),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,33.5,0.56,No
+2026-05-27,22:49,Miércoles,22,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 2 (Episode 2),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,5.5,0.09,No
+2026-05-28,21:54,Jueves,21,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 3 (Episode 3),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,44.2,0.74,Sí
+2026-05-28,22:39,Jueves,22,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 4 (Episode 4),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,3.9,0.06,No
+2026-05-28,22:54,Jueves,22,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 4 (Episode 4),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,2.6,0.04,No
+2026-05-29,22:59,Viernes,22,Mayo,A Good Girl's Guide to Murder: Season 2: Episode 4 (Episode 4),A Good Girl's Guide to Murder,Serie,Policial y thriller,TV,3.4,0.06,No
+2026-06-13,19:50,Sábado,19,Junio,The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Fellowship of the Ring,Película,Fantasía,TV,70.8,1.18,No
+2026-06-13,21:08,Sábado,21,Junio,The Lord of the Rings: The Fellowship of the Ring,The Lord of the Rings: The Fellowship of the Ring,Película,Fantasía,TV,106.7,1.78,No
+2026-06-14,00:42,Domingo,0,Junio,Emi Martínez: The Kid Who Stops Time,Emi Martínez: The Kid Who Stops Time,Película,Documental,TV,16.3,0.27,Sí
+2026-06-16,10:59,Martes,10,Junio,The Four Seasons: Season 2: Hiking (Episode 1),The Four Seasons,Serie,Comedia,TV,24.0,0.4,No
+2026-06-17,11:46,Miércoles,11,Junio,The Four Seasons: Season 2: Funky Motel (Episode 2),The Four Seasons,Serie,Comedia,TV,5.2,0.09,No
+2026-06-17,12:02,Miércoles,12,Junio,The Four Seasons: Season 2: Funky Motel (Episode 2),The Four Seasons,Serie,Comedia,TV,20.8,0.35,No
+2026-06-17,18:46,Miércoles,18,Junio,The Four Seasons: Season 2: Down the Shore (Episode 3),The Four Seasons,Serie,Comedia,TV,30.0,0.5,No
+2026-06-17,19:16,Miércoles,19,Junio,The Four Seasons: Season 2: On the Boardwalk (Episode 4),The Four Seasons,Serie,Comedia,TV,6.7,0.11,No
+2026-06-18,11:31,Jueves,11,Junio,The Four Seasons: Season 2: On the Boardwalk (Episode 4),The Four Seasons,Serie,Comedia,TV,23.9,0.4,No
+2026-06-18,13:28,Jueves,13,Junio,The Four Seasons: Season 2: Big Thanksgiving (Episode 5),The Four Seasons,Serie,Comedia,TV,27.2,0.45,No
+2026-06-18,18:11,Jueves,18,Junio,The Four Seasons: Season 2: Little Thanksgiving (Episode 6),The Four Seasons,Serie,Comedia,TV,28.3,0.47,No
+2026-06-18,18:50,Jueves,18,Junio,The Four Seasons: Season 2: Trento (Episode 7),The Four Seasons,Serie,Comedia,TV,15.6,0.26,No
+2026-06-18,20:21,Jueves,20,Junio,The Four Seasons: Season 2: Trento (Episode 7),The Four Seasons,Serie,Comedia,TV,12.2,0.2,No
+2026-06-18,20:33,Jueves,20,Junio,The Four Seasons: Season 2: Maratona (Episode 8),The Four Seasons,Serie,Comedia,TV,31.7,0.53,No
+2026-06-20,20:58,Sábado,20,Junio,Voicemails for Isabelle,Voicemails for Isabelle,Película,Romance,TV,51.5,0.86,No
+2026-06-20,22:01,Sábado,22,Junio,Voicemails for Isabelle,Voicemails for Isabelle,Película,Romance,TV,60.5,1.01,No
+2026-06-30,00:38,Martes,0,Junio,Gilmore Girls: A Year in the Life: Limited Series: Winter (Episode 1),Gilmore Girls,Serie,Comedia,iPad,33.5,0.56,No
+2026-06-30,12:00,Martes,12,Junio,Gilmore Girls: A Year in the Life: Limited Series: Winter (Episode 1),Gilmore Girls,Serie,Comedia,iPad,55.8,0.93,No
+2026-06-30,12:56,Martes,12,Junio,Gilmore Girls: A Year in the Life: Limited Series: Spring (Episode 2),Gilmore Girls,Serie,Comedia,iPad,14.8,0.25,No
+2026-06-30,16:11,Martes,16,Junio,Gilmore Girls: A Year in the Life: Limited Series: Spring (Episode 2),Gilmore Girls,Serie,Comedia,iPad,71.7,1.19,No
+2026-06-30,17:22,Martes,17,Junio,Gilmore Girls: A Year in the Life: Limited Series: Summer (Episode 3),Gilmore Girls,Serie,Comedia,iPad,45.5,0.76,No
+2026-06-30,21:12,Martes,21,Junio,Gilmore Girls: A Year in the Life: Limited Series: Summer (Episode 3),Gilmore Girls,Serie,Comedia,iPad,41.5,0.69,No
+2026-06-30,21:57,Martes,21,Junio,Gilmore Girls: A Year in the Life: Limited Series: Fall (Episode 4),Gilmore Girls,Serie,Comedia,iPad,55.5,0.93,Sí
+2026-07-01,11:30,Miércoles,11,Julio,Gilmore Girls: A Year in the Life: Limited Series: Fall (Episode 4),Gilmore Girls,Serie,Comedia,iPad,44.1,0.73,No
+2026-07-05,22:29,Domingo,22,Julio,Shall We Dance?,Shall We Dance?,Película,Musical y baile,TV,101.1,1.69,No
+2026-07-27,22:58,Lunes,22,Julio,"Sex, Explained: Limited Series: Attraction (Episode 2)","Sex, Explained",Serie,Documental,Compu,16.8,0.28,No
+2026-08-02,17:41,Domingo,17,Agosto,Community: Season 1: Community (Episode 1),Community,Serie,Comedia,iPad,21.3,0.35,No
+2026-08-02,18:02,Domingo,18,Agosto,Community: Season 1: Spanish 101 (Episode 2),Community,Serie,Comedia,iPad,21.3,0.35,No
+2026-08-02,18:24,Domingo,18,Agosto,Community: Season 1: Introduction to Film (Episode 3),Community,Serie,Comedia,iPad,6.8,0.11,Sí
+2026-08-02,23:23,Domingo,23,Agosto,Community: Season 1: Introduction to Film (Episode 3),Community,Serie,Comedia,iPad,4.0,0.07,No
+2026-08-03,09:24,Lunes,9,Agosto,Community: Season 1: Introduction to Film (Episode 3),Community,Serie,Comedia,iPad,5.3,0.09,No
+2026-08-03,12:02,Lunes,12,Agosto,Community: Season 1: Social Psychology (Episode 4),Community,Serie,Comedia,iPad,22.5,0.37,No
+2026-08-03,12:25,Lunes,12,Agosto,Community: Season 1: Advanced Criminal Law (Episode 5),Community,Serie,Comedia,iPad,21.6,0.36,No
+2026-08-03,12:47,Lunes,12,Agosto,"Community: Season 1: Football, Feminism and You (Episode 6)",Community,Serie,Comedia,iPad,21.3,0.35,No
+2026-08-03,13:10,Lunes,13,Agosto,Community: Season 1: Introduction to Statistics (Episode 7),Community,Serie,Comedia,iPad,18.6,0.31,No
+2026-08-03,13:29,Lunes,13,Agosto,Community: Season 1: Home Economics (Episode 8),Community,Serie,Comedia,iPad,21.2,0.35,No
+2026-08-03,13:51,Lunes,13,Agosto,Community: Season 1: Debate 109 (Episode 9),Community,Serie,Comedia,iPad,19.5,0.33,Sí
+2026-08-05,18:18,Miércoles,18,Agosto,Love Is Blind: Argentina: Season 2: Somebody to Love (Episode 1),Love Is Blind: Argentina,Serie,Reality,TV,42.5,0.71,No
+2026-08-05,19:23,Miércoles,19,Agosto,Love Is Blind: Argentina: Season 2: Somebody to Love (Episode 1),Love Is Blind: Argentina,Serie,Reality,TV,9.5,0.16,No
+2026-08-05,19:37,Miércoles,19,Agosto,Love Is Blind: Argentina: Season 2: Somebody to Love (Episode 1),Love Is Blind: Argentina,Serie,Reality,TV,12.9,0.22,No
+2026-08-05,20:25,Miércoles,20,Agosto,Love Is Blind: Argentina: Season 2: A Knife to the Chest (Episode 2),Love Is Blind: Argentina,Serie,Reality,TV,7.0,0.12,No
+2026-08-05,20:56,Miércoles,20,Agosto,Love Is Blind: Argentina: Season 2: A Knife to the Chest (Episode 2),Love Is Blind: Argentina,Serie,Reality,TV,49.9,0.83,No
+2026-08-05,21:49,Miércoles,21,Agosto,Love Is Blind: Argentina: Season 2: Another Chance at Love (Episode 3),Love Is Blind: Argentina,Serie,Reality,TV,50.6,0.84,Sí
+2026-08-05,22:48,Miércoles,22,Agosto,Love Is Blind: Argentina: Season 2: Another Chance at Love (Episode 3),Love Is Blind: Argentina,Serie,Reality,TV,11.4,0.19,No
+2026-08-05,23:00,Miércoles,23,Agosto,Love Is Blind: Argentina: Season 2: How I Wish I Could Touch You (Episode 4),Love Is Blind: Argentina,Serie,Reality,TV,38.5,0.64,No
+2026-08-05,23:51,Miércoles,23,Agosto,Love Is Blind: Argentina: Season 2: How I Wish I Could Touch You (Episode 4),Love Is Blind: Argentina,Serie,Reality,TV,9.6,0.16,No
+2026-08-06,00:28,Jueves,0,Agosto,Love Is Blind: Argentina: Season 2: How I Wish I Could Touch You (Episode 4),Love Is Blind: Argentina,Serie,Reality,TV,3.6,0.06,No
+2026-08-06,13:52,Jueves,13,Agosto,Love Is Blind: Argentina: Season 2: Paddling in Place (Episode 5),Love Is Blind: Argentina,Serie,Reality,TV,56.3,0.94,No
+2026-08-06,21:30,Jueves,21,Agosto,Love Is Blind: Argentina: Season 2: A New Adventure (Episode 6),Love Is Blind: Argentina,Serie,Reality,TV,41.5,0.69,No
+2026-08-06,22:31,Jueves,22,Agosto,Love Is Blind: Argentina: Season 2: A New Adventure (Episode 6),Love Is Blind: Argentina,Serie,Reality,TV,14.7,0.24,No
+2026-08-06,22:46,Jueves,22,Agosto,"Love Is Blind: Argentina: Season 2: Well, Look Who Showed Up (Episode 7)",Love Is Blind: Argentina,Serie,Reality,TV,51.8,0.86,No
+2026-08-06,23:45,Jueves,23,Agosto,Love Is Blind: Argentina: Season 2: Bad Influences (Episode 8),Love Is Blind: Argentina,Serie,Reality,TV,15.0,0.25,Sí
+2026-08-07,14:44,Viernes,14,Agosto,Love Is Blind: Argentina: Season 2: Bad Influences (Episode 8),Love Is Blind: Argentina,Serie,Reality,TV,42.0,0.7,No
+2026-08-07,15:59,Viernes,15,Agosto,Love Is Blind: Argentina: Season 2: Farewell to Single Life? (Episode 9),Love Is Blind: Argentina,Serie,Reality,TV,21.8,0.36,No
+2026-08-07,22:31,Viernes,22,Agosto,Love Is Blind: Argentina: Season 2: Farewell to Single Life? (Episode 9),Love Is Blind: Argentina,Serie,Reality,TV,35.1,0.59,No
+2026-08-07,23:06,Viernes,23,Agosto,Love Is Blind: Argentina: Season 2: The Most Important Decision of My Life (Episode 10),Love Is Blind: Argentina,Serie,Reality,TV,15.3,0.26,No
+2026-08-07,23:42,Viernes,23,Agosto,Love Is Blind: Argentina: Season 2: The Most Important Decision of My Life (Episode 10),Love Is Blind: Argentina,Serie,Reality,TV,10.5,0.17,No
+2026-08-14,22:47,Viernes,22,Agosto,Moria: Season 1: The Obelisk With Tits (Episode 1),Moria,Serie,Drama,TV,45.3,0.75,No
+2026-08-14,23:33,Viernes,23,Agosto,Moria: Season 1: I'm from a Different Galaxy (Episode 2),Moria,Serie,Drama,TV,35.0,0.58,No
+2026-08-15,00:09,Sábado,0,Agosto,Moria: Season 1: I'm More Than My Body (Episode 3),Moria,Serie,Drama,TV,33.6,0.56,No
+2026-08-15,00:42,Sábado,0,Agosto,"Moria: Season 1: If You Want to Cry, Cry (Episode 4)",Moria,Serie,Drama,TV,33.2,0.55,No
+2026-08-15,20:18,Sábado,20,Agosto,Moria: Season 1: Japaleta (Episode 5),Moria,Serie,Drama,TV,28.6,0.48,No
+2026-08-15,22:07,Sábado,22,Agosto,Moria: Season 1: Japaleta (Episode 5),Moria,Serie,Drama,TV,3.7,0.06,No
+2026-08-15,22:10,Sábado,22,Agosto,Moria: Season 1: Don't Talk About Me (Episode 6),Moria,Serie,Drama,TV,32.1,0.54,No
+2026-08-15,22:50,Sábado,22,Agosto,Moria: Season 1: I'm Impressed by How Famous I Am (Episode 7),Moria,Serie,Drama,TV,26.9,0.45,No
+2026-08-15,23:17,Sábado,23,Agosto,Moria: Season 1: You'll Always Know What I'm Up To (Episode 8),Moria,Serie,Drama,TV,39.6,0.66,Sí
+2026-08-16,13:12,Domingo,13,Agosto,Love Is Blind: Argentina: Season 2: The Most Important Decision of My Life (Episode 10),Love Is Blind: Argentina,Serie,Reality,TV,25.9,0.43,No
+2026-08-16,13:38,Domingo,13,Agosto,Love Is Blind: Argentina: Season 2: The Reunion (Episode 11),Love Is Blind: Argentina,Serie,Reality,TV,25.8,0.43,No
+2026-08-16,17:17,Domingo,17,Agosto,The Producers,The Producers,Película,Musical y baile,TV,2.1,0.04,No
+2026-08-17,00:21,Lunes,0,Agosto,Rafa: Limited Series: No Tomorrow (Episode 1),Rafa,Serie,Drama,TV,2.5,0.04,Sí
+2026-08-22,12:58,Sábado,12,Agosto,Death Inc.: Season 4: Episode 1 (Episode 1),Death Inc.,Serie,Comedia,TV,27.6,0.46,Sí
+2026-08-22,13:26,Sábado,13,Agosto,Death Inc.: Season 4: Episode 2 (Episode 2),Death Inc.,Serie,Comedia,TV,26.5,0.44,No
+2026-08-22,13:52,Sábado,13,Agosto,Death Inc.: Season 4: Episode 3 (Episode 3),Death Inc.,Serie,Comedia,TV,27.7,0.46,No
+2026-08-22,14:20,Sábado,14,Agosto,Death Inc.: Season 4: Episode 4 (Episode 4),Death Inc.,Serie,Comedia,TV,28.5,0.48,No
+2026-08-23,11:33,Domingo,11,Agosto,Death Inc.: Season 4: Episode 5 (Episode 5),Death Inc.,Serie,Comedia,TV,31.5,0.52,Sí
+2026-08-23,12:05,Domingo,12,Agosto,Death Inc.: Season 4: Episode 6 (Episode 6),Death Inc.,Serie,Comedia,TV,36.5,0.61,No
+2026-08-23,22:14,Domingo,22,Agosto,The Producers,The Producers,Película,Musical y baile,TV,125.5,2.09,No
+2026-08-29,22:15,Sábado,22,Agosto,No Hard Feelings,No Hard Feelings,Película,Comedia,TV,100.2,1.67,No
+2026-09-05,20:17,Sábado,20,Septiembre,The Whisper Man,The Whisper Man,Película,Policial y thriller,TV,121.0,2.02,No
+2026-09-12,21:54,Sábado,21,Septiembre,Save the Last Dance,Save the Last Dance,Película,Musical y baile,TV,111.7,1.86,No
+2026-09-17,17:00,Jueves,17,Septiembre,The Gentlemen: Season 2: The Road To Kingdom (Episode 1),The Gentlemen,Serie,Policial y thriller,TV,23.0,0.38,No
+2026-09-23,10:58,Miércoles,10,Septiembre,The Gentlemen: Season 2: The Road To Kingdom (Episode 1),The Gentlemen,Serie,Policial y thriller,TV,2.3,0.04,Sí
+2026-09-23,18:16,Miércoles,18,Septiembre,The Gentlemen: Season 2: The Road To Kingdom (Episode 1),The Gentlemen,Serie,Policial y thriller,TV,11.1,0.18,No
+2026-10-03,19:44,Sábado,19,Octubre,Remarkably Bright Creatures,Remarkably Bright Creatures,Película,Drama,TV,34.9,0.58,No
+2026-10-03,20:25,Sábado,20,Octubre,Remarkably Bright Creatures,Remarkably Bright Creatures,Película,Drama,TV,14.1,0.23,No
+2026-10-03,21:05,Sábado,21,Octubre,Remarkably Bright Creatures,Remarkably Bright Creatures,Película,Drama,TV,8.7,0.14,No
+2026-10-03,21:31,Sábado,21,Octubre,Remarkably Bright Creatures,Remarkably Bright Creatures,Película,Drama,TV,50.5,0.84,No
+2026-10-15,19:44,Jueves,19,Octubre,East of Eden: Limited Series: Brothers (Episode 1),East of Eden,Serie,De época,TV,48.2,0.8,Sí
+2026-10-15,20:34,Jueves,20,Octubre,East of Eden: Limited Series: Cathy (Episode 2),East of Eden,Serie,De época,TV,4.5,0.08,No
+2026-10-15,20:48,Jueves,20,Octubre,East of Eden: Limited Series: Cathy (Episode 2),East of Eden,Serie,De época,TV,53.7,0.9,No
+2026-10-15,22:27,Jueves,22,Octubre,East of Eden: Limited Series: In the Valley (Episode 3),East of Eden,Serie,De época,TV,41.3,0.69,Sí
+2026-10-15,23:39,Jueves,23,Octubre,East of Eden: Limited Series: In the Valley (Episode 3),East of Eden,Serie,De época,TV,13.7,0.23,No
+2026-10-15,23:52,Jueves,23,Octubre,East of Eden: Limited Series: Kate (Episode 4),East of Eden,Serie,De época,TV,57.8,0.96,No
+2026-10-16,14:23,Viernes,14,Octubre,East of Eden: Limited Series: Departure (Episode 5),East of Eden,Serie,De época,TV,52.8,0.88,No
+2026-10-16,22:10,Viernes,22,Octubre,East of Eden: Limited Series: The Great Try (Episode 6),East of Eden,Serie,De época,TV,40.0,0.67,No
+2026-10-16,23:41,Viernes,23,Octubre,East of Eden: Limited Series: The Great Try (Episode 6),East of Eden,Serie,De época,TV,17.2,0.29,No
+2026-10-17,00:09,Sábado,0,Octubre,East of Eden: Limited Series: Timshel (Episode 7),East of Eden,Serie,De época,TV,64.4,1.07,No
+2026-10-22,16:31,Jueves,16,Octubre,Nobody Wants This: Season 3: It's Perfect (Episode 1),Nobody Wants This,Serie,Romance,TV,9.9,0.17,No
+2026-10-22,16:55,Jueves,16,Octubre,Nobody Wants This: Season 3: It's Perfect (Episode 1),Nobody Wants This,Serie,Romance,TV,13.0,0.22,No
+2026-10-22,17:09,Jueves,17,Octubre,Nobody Wants This: Season 3: Daddy's Home (Episode 2),Nobody Wants This,Serie,Romance,TV,8.5,0.14,No
+2026-10-22,17:47,Jueves,17,Octubre,Nobody Wants This: Season 3: Daddy's Home (Episode 2),Nobody Wants This,Serie,Romance,TV,19.2,0.32,Sí
+2026-10-22,18:06,Jueves,18,Octubre,Nobody Wants This: Season 3: Housewarming (Episode 3),Nobody Wants This,Serie,Romance,TV,27.0,0.45,No
+2026-10-22,18:33,Jueves,18,Octubre,Nobody Wants This: Season 3: Brian's Wedding (Episode 4),Nobody Wants This,Serie,Romance,TV,25.9,0.43,No
+2026-10-22,18:59,Jueves,18,Octubre,Nobody Wants This: Season 3: The Love Card (Episode 5),Nobody Wants This,Serie,Romance,TV,24.8,0.41,No
+2026-10-22,19:24,Jueves,19,Octubre,Nobody Wants This: Season 3: Heatwave (Episode 6),Nobody Wants This,Serie,Romance,TV,26.0,0.43,No
+2026-10-22,19:53,Jueves,19,Octubre,Nobody Wants This: Season 3: Watch What Happens (Episode 7),Nobody Wants This,Serie,Romance,TV,20.3,0.34,No
+2026-10-22,21:07,Jueves,21,Octubre,Nobody Wants This: Season 3: Watch What Happens (Episode 7),Nobody Wants This,Serie,Romance,TV,4.2,0.07,No
+2026-10-22,21:11,Jueves,21,Octubre,Nobody Wants This: Season 3: One in a Million (Episode 8),Nobody Wants This,Serie,Romance,TV,27.6,0.46,No
+2026-10-22,21:39,Jueves,21,Octubre,Nobody Wants This: Season 3: Last Christmas (Episode 9),Nobody Wants This,Serie,Romance,TV,24.7,0.41,No
+2026-10-22,22:08,Jueves,22,Octubre,Nobody Wants This: Season 3: The Plunge (Episode 10),Nobody Wants This,Serie,Romance,TV,24.8,0.41,No
+2026-10-29,21:43,Jueves,21,Octubre,Lupin: Part 4: Chapter 1 (Episode 1),Lupin,Serie,Policial y thriller,TV,15.6,0.26,No
+2026-10-30,21:56,Viernes,21,Octubre,Lupin: Part 4: Chapter 1 (Episode 1),Lupin,Serie,Policial y thriller,TV,19.4,0.32,No
+2026-10-30,22:15,Viernes,22,Octubre,Lupin: Part 4: Chapter 2 (Episode 2),Lupin,Serie,Policial y thriller,TV,24.3,0.41,No
+2026-10-30,23:00,Viernes,23,Octubre,Lupin: Part 4: Chapter 2 (Episode 2),Lupin,Serie,Policial y thriller,TV,4.5,0.07,No
+2026-10-31,13:59,Sábado,13,Octubre,Lupin: Part 4: Chapter 2 (Episode 2),Lupin,Serie,Policial y thriller,TV,9.6,0.16,No
+2026-11-01,13:06,Domingo,13,Noviembre,Inside Man: Season 1: Episode 1 (Episode 1),Inside Man,Serie,Policial y thriller,TV,21.5,0.36,No
+2026-11-01,15:38,Domingo,15,Noviembre,Therapy Done Right,Therapy Done Right,Película,Documental,TV,32.3,0.54,No
+2026-11-03,21:33,Martes,21,Noviembre,Nobody Wants This: Season 3: It's Perfect (Episode 1),Nobody Wants This,Serie,Romance,TV,4.4,0.07,No
+2026-11-03,21:43,Martes,21,Noviembre,Nobody Wants This: Season 3: It's Perfect (Episode 1),Nobody Wants This,Serie,Romance,TV,21.9,0.36,No
+2026-11-03,22:09,Martes,22,Noviembre,Nobody Wants This: Season 3: Daddy's Home (Episode 2),Nobody Wants This,Serie,Romance,TV,13.5,0.23,No
+2026-11-09,15:49,Lunes,15,Noviembre,Black Doves: Season 2: Black Door (Episode 1),Black Doves,Serie,Policial y thriller,TV,32.5,0.54,No
+2026-11-09,18:08,Lunes,18,Noviembre,Black Doves: Season 2: Black Door (Episode 1),Black Doves,Serie,Policial y thriller,TV,14.3,0.24,No
+2026-11-09,18:27,Lunes,18,Noviembre,Black Doves: Season 2: Put Your Head On My Shoulder (Episode 2),Black Doves,Serie,Policial y thriller,TV,49.9,0.83,No
+2026-11-10,21:47,Martes,21,Noviembre,Black Doves: Season 2: Put Your Head On My Shoulder (Episode 2),Black Doves,Serie,Policial y thriller,TV,2.9,0.05,No
+2026-11-10,21:57,Martes,21,Noviembre,Black Doves: Season 2: P is for Poison (Episode 3),Black Doves,Serie,Policial y thriller,TV,33.2,0.55,No
+2026-11-10,23:04,Martes,23,Noviembre,Black Doves: Season 2: P is for Poison (Episode 3),Black Doves,Serie,Policial y thriller,TV,11.9,0.2,No
+2026-11-15,17:47,Domingo,17,Noviembre,Black Doves: Season 2: The Opportunity to Become Savage (Episode 4),Black Doves,Serie,Policial y thriller,TV,13.4,0.22,Sí
+2026-11-15,22:35,Domingo,22,Noviembre,Black Doves: Season 2: The Opportunity to Become Savage (Episode 4),Black Doves,Serie,Policial y thriller,Compu,54.6,0.91,No
+2026-11-15,23:30,Domingo,23,Noviembre,Black Doves: Season 2: Murder Mix (Episode 5),Black Doves,Serie,Policial y thriller,Compu,43.4,0.72,No
+2026-11-16,18:59,Lunes,18,Noviembre,Black Doves: Season 2: Peace Summit (Episode 6),Black Doves,Serie,Policial y thriller,TV,6.8,0.11,Sí
+2026-11-16,19:16,Lunes,19,Noviembre,Black Doves: Season 2: Peace Summit (Episode 6),Black Doves,Serie,Policial y thriller,TV,44.2,0.74,No
+2026-11-16,21:55,Lunes,21,Noviembre,The Body: Season 1: Slutty God (Episode 1),The Body,Serie,Drama,TV,58.0,0.97,No
+2026-11-16,23:48,Lunes,23,Noviembre,"The Body: Season 1: Jesus, Literally (Episode 2)",The Body,Serie,Drama,Compu,47.8,0.8,No
+2026-11-17,08:59,Martes,8,Noviembre,The Body: Season 1: Unholy Thoughts (Episode 3),The Body,Serie,Drama,TV,16.9,0.28,No
+2026-11-19,08:43,Jueves,8,Noviembre,The Body: Season 1: Unholy Thoughts (Episode 3),The Body,Serie,Drama,Compu,26.6,0.44,No
+2026-11-20,10:12,Viernes,10,Noviembre,The Body: Season 1: I Saw Grace Franklin With The Devil (Episode 4),The Body,Serie,Drama,TV,33.8,0.56,Sí
+2026-11-20,13:07,Viernes,13,Noviembre,The Body: Season 1: I Saw Grace Franklin With The Devil (Episode 4),The Body,Serie,Drama,Compu,20.4,0.34,No
+2026-11-20,13:31,Viernes,13,Noviembre,The Body: Season 1: Faking It (Episode 5),The Body,Serie,Drama,Compu,15.5,0.26,No
+2026-11-20,14:47,Viernes,14,Noviembre,The Body: Season 1: Faking It (Episode 5),The Body,Serie,Drama,Compu,38.8,0.65,No
+2026-11-20,15:26,Viernes,15,Noviembre,The Body: Season 1: Star Quality (Episode 6),The Body,Serie,Drama,Compu,51.0,0.85,No
+2026-11-20,22:20,Viernes,22,Noviembre,The Body: Season 1: Holy Trinity (Episode 7),The Body,Serie,Drama,TV,60.4,1.01,No
+2026-11-20,23:21,Viernes,23,Noviembre,The Body: Season 1: Coming Out (Episode 8),The Body,Serie,Drama,TV,54.5,0.91,No
+2026-11-24,22:23,Martes,22,Noviembre,The Empress: Season 3: The Return (Episode 1),The Empress,Serie,De época,TV,11.0,0.18,No
+2026-11-25,21:06,Miércoles,21,Noviembre,The Empress: Season 3: The Return (Episode 1),The Empress,Serie,De época,TV,9.2,0.15,No
+2026-11-27,22:54,Viernes,22,Noviembre,The Empress: Season 3: The Return (Episode 1),The Empress,Serie,De época,Compu,10.5,0.17,No
+2026-11-28,13:43,Sábado,13,Noviembre,The Empress: Season 3: The Return (Episode 1),The Empress,Serie,De época,iPhone,25.3,0.42,No
+2026-11-28,14:08,Sábado,14,Noviembre,The Empress: Season 3: The Island (Episode 2),The Empress,Serie,De época,iPhone,50.2,0.84,Sí
+2026-11-28,17:48,Sábado,17,Noviembre,The Empress: Season 3: To Family (Episode 3),The Empress,Serie,De época,Compu,52.6,0.88,No
+2026-11-29,12:01,Domingo,12,Noviembre,The Empress: Season 3: Out onto the Open Sea (Episode 4),The Empress,Serie,De época,Compu,50.7,0.84,No
+2026-11-29,14:59,Domingo,14,Noviembre,The Empress: Season 3: In Another Life (Episode 5),The Empress,Serie,De época,Compu,58.8,0.98,No
+2026-11-30,00:14,Lunes,0,Noviembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,Compu,13.1,0.22,No
+2026-11-30,10:57,Lunes,10,Noviembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,Compu,2.8,0.05,No
+2026-12-02,13:22,Miércoles,13,Diciembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,Compu,9.8,0.16,No
+2026-12-02,13:41,Miércoles,13,Diciembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,iPhone,2.4,0.04,No
+2026-12-02,13:44,Miércoles,13,Diciembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,iPhone,12.7,0.21,No
+2026-12-03,00:29,Jueves,0,Diciembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,Compu,14.8,0.25,No
+2026-12-04,13:58,Viernes,13,Diciembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,Compu,4.8,0.08,No
+2026-12-04,22:19,Viernes,22,Diciembre,The Empress: Season 3: Until We Meet Again (Episode 6),The Empress,Serie,De época,Compu,4.7,0.08,No
