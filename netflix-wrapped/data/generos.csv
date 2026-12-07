@@ -1,60 +1,60 @@
-titulo,tipo,horas,genero,revisar
-Love Is Blind,Serie,13.4,Reality,
-Love Is Blind: Argentina,Serie,9.9,Reality,
-Love Life,Serie,9.7,Romance,
-Bridgerton,Serie,8.3,De época,
-Outlander,Serie,7.7,De época,
-The Body,Serie,7.1,Drama,sí
-How To Get To Heaven From Belfast,Serie,6.7,Comedia,
-East of Eden,Serie,6.6,De época,
-Heartbreak High,Serie,6.2,Drama,
-Gilmore Girls,Serie,6.0,Comedia,
-The Empress,Serie,5.6,De época,
-Reality Check: Inside America's Next Top Model,Serie,5.2,Documental,
-Black Doves,Serie,5.1,Policial y thriller,
-Nobody Wants This,Serie,4.9,Romance,
-Moria,Serie,4.6,Drama,sí
-Envious,Serie,4.2,Comedia,
-BEEF,Serie,4.1,Comedia,
-The Four Seasons,Serie,3.8,Comedia,
-Unchosen,Serie,3.7,Policial y thriller,sí
-Community,Serie,3.1,Comedia,
-Death Inc.,Serie,3.0,Comedia,sí
-Rick and Morty,Serie,2.7,Animación,
-Agatha Christie's Seven Dials,Serie,2.6,Policial y thriller,
-A Good Girl's Guide to Murder,Serie,2.5,Policial y thriller,
-TURN: Washington's Spies,Serie,1.7,De época,
-Finding Her Edge,Serie,1.6,Romance,sí
-Time Flies,Serie,1.6,Comedia,sí
-Lupin,Serie,1.2,Policial y thriller,
-Ripple,Serie,1.0,Drama,sí
-The Gentlemen,Serie,0.6,Policial y thriller,
-Something Very Bad Is Going to Happen,Serie,0.4,Policial y thriller,sí
-Inside Man,Serie,0.4,Policial y thriller,
-"Sex, Explained",Serie,0.3,Documental,
-In the Mud,Serie,0.2,Policial y thriller,sí
-Running Point,Serie,0.2,Comedia,
-Vladimir,Serie,0.2,Drama,sí
-30 Rock,Serie,0.1,Comedia,
-Rafa,Serie,0.0,Drama,sí
-The Lord of the Rings: The Fellowship of the Ring,Película,3.0,Fantasía,
-The Producers,Película,2.1,Musical y baile,
-In Her Shoes,Película,2.1,Comedia,
-The Whisper Man,Película,2.0,Policial y thriller,
-Step Up,Película,2.0,Musical y baile,
-You've Got Mail,Película,1.9,Romance,
-Burlesque,Película,1.9,Musical y baile,
-Voicemails for Isabelle,Película,1.9,Romance,sí
-Save the Last Dance,Película,1.9,Musical y baile,
-Remarkably Bright Creatures,Película,1.8,Drama,
-27 Dresses,Película,1.7,Romance,
-Shall We Dance?,Película,1.7,Musical y baile,
-No Hard Feelings,Película,1.7,Comedia,
-She Came to Me,Película,1.7,Romance,
-Apex,Película,1.5,Policial y thriller,sí
-Ladies First,Película,1.4,Comedia,sí
-The Book of Life,Película,1.4,Animación,
-Therapy Done Right,Película,0.5,Documental,sí
-Chicago,Película,0.5,Musical y baile,
-Emi Martínez: The Kid Who Stops Time,Película,0.3,Documental,
-People We Meet on Vacation,Película,0.1,Romance,
+titulo,tipo,horas,genero
+Love Is Blind,Serie,13.4,Reality
+Love Is Blind: Argentina,Serie,9.9,Reality
+Love Life,Serie,9.7,Romance
+Bridgerton,Serie,8.3,De época
+Outlander,Serie,7.7,De época
+The Body,Serie,7.1,Drama
+How To Get To Heaven From Belfast,Serie,6.7,Comedia
+East of Eden,Serie,6.6,De época
+Heartbreak High,Serie,6.2,Drama
+Gilmore Girls,Serie,6,Comedia
+The Empress,Serie,5.6,De época
+Reality Check: Inside America's Next Top Model,Serie,5.2,Documental
+Black Doves,Serie,5.1,Policial y thriller
+Nobody Wants This,Serie,4.9,Romance
+Moria,Serie,4.6,Drama
+Envious,Serie,4.2,Comedia
+BEEF,Serie,4.1,Comedia
+The Four Seasons,Serie,3.8,Comedia
+Unchosen,Serie,3.7,Policial y thriller
+Community,Serie,3.1,Comedia
+Death Inc.,Serie,3,Comedia
+Rick and Morty,Serie,2.7,Animación
+Agatha Christie's Seven Dials,Serie,2.6,Policial y thriller
+A Good Girl's Guide to Murder,Serie,2.5,Policial y thriller
+TURN: Washington's Spies,Serie,1.7,De época
+Finding Her Edge,Serie,1.6,Romance
+Time Flies,Serie,1.6,Comedia
+Lupin,Serie,1.2,Policial y thriller
+Ripple,Serie,1,Drama
+The Gentlemen,Serie,0.6,Policial y thriller
+Something Very Bad Is Going to Happen,Serie,0.4,Policial y thriller
+Inside Man,Serie,0.4,Policial y thriller
+"Sex, Explained",Serie,0.3,Documental
+In the Mud,Serie,0.2,Policial y thriller
+Running Point,Serie,0.2,Comedia
+Vladimir,Serie,0.2,Drama
+30 Rock,Serie,0.1,Comedia
+Rafa,Serie,0,Drama
+The Lord of the Rings: The Fellowship of the Ring,Película,3,Fantasía
+The Producers,Película,2.1,Musical y baile
+In Her Shoes,Película,2.1,Comedia
+The Whisper Man,Película,2,Policial y thriller
+Step Up,Película,2,Musical y baile
+You've Got Mail,Película,1.9,Romance
+Burlesque,Película,1.9,Musical y baile
+Voicemails for Isabelle,Película,1.9,Romance
+Save the Last Dance,Película,1.9,Musical y baile
+Remarkably Bright Creatures,Película,1.8,Drama
+27 Dresses,Película,1.7,Romance
+Shall We Dance?,Película,1.7,Musical y baile
+No Hard Feelings,Película,1.7,Comedia
+She Came to Me,Película,1.7,Romance
+Apex,Película,1.5,Policial y thriller
+Ladies First,Película,1.4,Comedia
+The Book of Life,Película,1.4,Animación
+Therapy Done Right,Película,0.5,Comedia
+Chicago,Película,0.5,Musical y baile
+Emi Martínez: The Kid Who Stops Time,Película,0.3,Documental
+People We Meet on Vacation,Película,0.1,Romance
