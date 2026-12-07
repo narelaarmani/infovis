@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Netflix Wrapped 2026</title>
+  <style>
+    :root {
+      --fondo: #141414;
+      --tarjeta: #1f1f1f;
+      --texto: #f5f5f5;
+      --texto-suave: #a3a3a3;
+      --rojo: #e50914;
+      --borde: #333333;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--fondo);
+      color: var(--texto);
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main { max-width: 900px; margin: 0 auto; padding: 0 20px 60px; }
+
+    /* Portada */
+    header { padding: 64px 0 32px; }
+    .marca { color: var(--rojo); font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; font-size: 14px; margin: 0; }
+    h1 { font-size: clamp(36px, 7vw, 64px); line-height: 1.05; margin: 8px 0 16px; }
+    .bajada { color: var(--texto-suave); font-size: 18px; max-width: 640px; margin: 0; }
+
+    /* Cifras del año */
+    .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 32px 0 8px; }
+    .cifra { background: var(--tarjeta); border-left: 4px solid var(--rojo); padding: 16px 18px; border-radius: 4px; }
+    .cifra .numero { display: block; font-size: 32px; font-weight: 700; line-height: 1.1; }
+    .cifra .que { color: var(--texto-suave); font-size: 14px; }
+
+    /* Secciones */
+    section { border-top: 1px solid var(--borde); padding: 40px 0 8px; }
+    h2 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; }
+    .herramienta { display: inline-block; background: var(--rojo); color: #fff; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 2px 8px; border-radius: 3px; margin-bottom: 12px; }
+    p { margin: 0 0 16px; }
+    .pendiente { color: var(--texto-suave); font-style: italic; }
+
+    /* Lugar del gráfico: borrar el div .grafico-pendiente y pegar el embed */
+    .grafico { background: #fff; border-radius: 4px; margin: 16px 0 24px; overflow: hidden; }
+    .grafico-pendiente { border: 2px dashed var(--borde); border-radius: 4px; min-height: 320px; display: flex; align-items: center; justify-content: center; color: var(--texto-suave); text-align: center; padding: 24px; margin: 16px 0 24px; }
+
+    footer { color: var(--texto-suave); font-size: 14px; border-top: 1px solid var(--borde); padding-top: 24px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <p class="marca">Netflix Wrapped</p>
+    <h1>Mi año en series y películas: 2026</h1>
+    <p class="bajada">
+      Bajé todos mis datos de Netflix y me pregunté qué dicen de mí: qué miré,
+      cuándo, en qué pantalla y si de verdad hago maratones.
+    </p>
+
+    <!-- Datos de 2026 (1/1 al 5/12): perfil NARELA, sin trailers ni vistas de menos de 2 minutos, hora de Argentina -->
+    <div class="cifras">
+      <div class="cifra"><span class="numero">179 h</span><span class="que">frente a Netflix (más de 7 días seguidos)</span></div>
+      <div class="cifra"><span class="numero">39</span><span class="que">series distintas, y 19 películas</span></div>
+      <div class="cifra"><span class="numero">Love Is Blind</span><span class="que">mi serie del año: 23 horas</span></div>
+      <div class="cifra"><span class="numero">Sábado</span><span class="que">mi día de Netflix: 56 horas</span></div>
+      <div class="cifra"><span class="numero">22 h</span><span class="que">mi hora favorita para mirar</span></div>
+      <div class="cifra"><span class="numero">86 %</span><span class="que">lo miré en la tele</span></div>
+    </div>
+  </header>
+
+  <section id="series">
+    <span class="herramienta">Flourish</span>
+    <h2>¿Qué series me comí este año?</h2>
+    <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
+    <!-- Pegá acá el embed de Flourish (Export & publish → Embed). Ejemplo:
+    <div class="flourish-embed flourish-chart" data-src="visualisation/NUMERO"></div>
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+    -->
+    <div class="grafico-pendiente">Gráfico de Flourish: bar chart race de horas por serie</div>
+  </section>
+
+  <section id="horarios">
+    <span class="herramienta">Datawrapper</span>
+    <h2>¿A qué hora miro Netflix?</h2>
+    <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
+    <!-- Pegá acá el embed de Datawrapper (Publish → Embed with iframe → copiar el código "responsive"). -->
+    <div class="grafico-pendiente">Gráfico de Datawrapper: mapa de calor de hora × día de la semana</div>
+  </section>
+
+  <section id="pantallas">
+    <span class="herramienta">RAWGraphs</span>
+    <h2>¿En qué pantalla miro cada cosa?</h2>
+    <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
+    <!-- RAWGraphs no tiene embed: exportá el gráfico como SVG, guardalo en esta carpeta y usá:
+    <div class="grafico"><object type="image/svg+xml" data="pantallas.svg" width="100%"></object></div>
+    -->
+    <div class="grafico-pendiente">Gráfico de RAWGraphs: sankey de pantalla → serie</div>
+  </section>
+
+  <section id="maratones">
+    <span class="herramienta">Tableau Public</span>
+    <h2>¿Hago maratones?</h2>
+    <p class="pendiente">Acá va un párrafo corto: qué muestra el gráfico y qué te llamó la atención.</p>
+    <!-- Pegá acá el embed de Tableau Public (botón Compartir → copiar "Código de inserción"). -->
+    <div class="grafico-pendiente">Tablero de Tableau Public: maratones por día</div>
+  </section>
+
+  <section id="conclusiones">
+    <h2>¿Qué aprendí de mí?</h2>
+    <p class="pendiente">Acá van tus conclusiones: dos o tres cosas que no sabías antes de mirar los datos.</p>
+  </section>
+
+  <footer>
+    <p>
+      <strong>Datos:</strong> mi historial de Netflix, pedido en Cuenta → Seguridad y privacidad →
+      Descargar tu información personal (archivo <code>ViewingActivity.csv</code>).
+      Usé solo mi perfil, saqué trailers, avances y vistas de menos de 2 minutos, y pasé la hora a Argentina.
+    </p>
+    <p>Trabajo práctico de Visualización de la Información · ITBA · 2026</p>
+  </footer>
+
+</main>
+</body>
+</html>
