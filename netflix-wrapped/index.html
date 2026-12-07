@@ -6,7 +6,7 @@
   <title>Mi Netflix Wrapped 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,600;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <style>
     :root {
       --negro: #0b0b0b;
@@ -20,9 +20,9 @@
       --gris-calido: #564d4d;
       --crema: #f5f5f1;
       --borde: #2e2e2e;
-      --display: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
-      --cuerpo: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      --mano: "Caveat", "Comic Sans MS", cursive;
+      --display: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --cuerpo: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --mano: "Instrument Serif", Georgia, serif;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -55,17 +55,16 @@
       75%  { transform: translate(-50%,-50%) scaleX(1); height: 100vh; opacity: .25; }
       100% { transform: translate(-50%,-50%) scaleX(1); height: 100vh; opacity: 0; }
     }
-    #intro .logo { position: relative; text-align: center; line-height: .82;
-      font-family: var(--display); color: var(--rojo); letter-spacing: .02em;
-      text-shadow: 0 0 40px rgba(229,9,20,.55);
+    #intro .logo { position: relative; text-align: center; width: min(78vw, 720px);
       animation: atravesar 1.1s 2.5s cubic-bezier(.7,0,.84,0) forwards; }
-    #intro .logo .fila { display: block; font-size: clamp(64px, 15vw, 210px); }
-    #intro .logo .fila + .fila { font-size: clamp(40px, 9.4vw, 132px); color: var(--texto);
-      text-shadow: 0 0 24px rgba(255,255,255,.25); letter-spacing: .14em; }
-    #intro .logo b { display: inline-block; font-weight: 400; opacity: 0;
-      transform: scale(1.8); filter: blur(12px);
-      animation: letra .55s cubic-bezier(.2,.8,.2,1) forwards; }
-    @keyframes letra { to { opacity: 1; transform: scale(1); filter: blur(0); } }
+    #intro .logo img { display: block; width: 100%; height: auto; opacity: 0;
+      transform: scale(1.6); filter: blur(14px) drop-shadow(0 0 40px rgba(229,9,20,.6));
+      animation: letra .9s .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    #intro .logo .wrapped { display: block; margin-top: 2.5%; font: 900 clamp(26px, 6.2vw, 62px)/1 var(--display);
+      letter-spacing: .42em; padding-left: .42em; color: var(--texto); opacity: 0; transform: translateY(20px);
+      animation: subir .7s 1.6s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes subir { to { opacity: 1; transform: none; } }
+    @keyframes letra { to { opacity: 1; transform: scale(1); filter: blur(0) drop-shadow(0 0 30px rgba(229,9,20,.45)); } }
     @keyframes atravesar {
       0%   { transform: scale(1); opacity: 1; filter: blur(0); }
       100% { transform: scale(9); opacity: 0; filter: blur(6px); }
@@ -111,7 +110,7 @@
     .filas { position: absolute; inset: 0; display: flex; flex-direction: column;
       justify-content: center; gap: 2.2vw; opacity: .16; z-index: 0; transform: rotate(-6deg) scale(1.2); }
     .fila-titulos { display: flex; gap: 2.5vw; white-space: nowrap; width: max-content;
-      font-family: var(--display); font-size: clamp(22px, 3.4vw, 46px); color: var(--texto);
+      font: 900 clamp(20px, 3vw, 40px) var(--display); letter-spacing: -.02em; color: var(--texto);
       animation: pasar 60s linear infinite; }
     .fila-titulos:nth-child(2) { animation-direction: reverse; animation-duration: 75s; color: var(--rojo); }
     .fila-titulos:nth-child(3) { animation-duration: 90s; }
@@ -119,16 +118,16 @@
     @keyframes pasar { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
     .titulo-tele { position: relative; z-index: 2; line-height: .8; padding: 0 4%; }
-    .titulo-tele .anio { font-family: var(--display); color: var(--texto-suave);
-      letter-spacing: .5em; font-size: clamp(14px, 1.8vw, 22px); margin-bottom: 1.2vw; padding-left: .5em; }
-    .titulo-tele h1 { margin: 0; font-family: var(--display); font-weight: 400; }
-    .titulo-tele h1 .netflix { display: block; color: var(--rojo); font-size: clamp(64px, 14vw, 190px);
-      letter-spacing: .02em; text-shadow: 0 0 50px rgba(229,9,20,.45), 0 6px 0 var(--bordo); }
-    .titulo-tele h1 .wrapped { display: block; color: var(--texto); font-size: clamp(36px, 7.6vw, 104px);
-      letter-spacing: .2em; padding-left: .2em; }
-    .titulo-tele .de { display: inline-block; font-family: var(--mano); font-weight: 700;
-      color: var(--crema); font-size: clamp(34px, 6vw, 82px); transform: rotate(-7deg);
-      margin-top: .1em; position: relative; }
+    .titulo-tele .anio { font: 600 clamp(11px, 1.3vw, 15px) var(--cuerpo); color: var(--texto-suave);
+      text-transform: uppercase; letter-spacing: .35em; margin-bottom: 2vw; padding-left: .35em; }
+    .titulo-tele h1 { margin: 0 auto; width: min(64vw, 640px); }
+    .titulo-tele h1 img { display: block; width: 100%; height: auto;
+      filter: drop-shadow(0 0 40px rgba(229,9,20,.45)); }
+    .titulo-tele h1 .wrapped { display: block; color: var(--texto); margin-top: 3%;
+      font: 900 clamp(24px, 5.4vw, 64px)/1 var(--display); letter-spacing: .42em; padding-left: .42em; }
+    .titulo-tele .de { display: inline-block; font-family: var(--mano); font-style: italic; font-weight: 400;
+      color: var(--crema); font-size: clamp(34px, 5.6vw, 76px); transform: rotate(-4deg);
+      margin-top: .25em; position: relative; }
     .titulo-tele .de::after { /* subrayado hecho a mano */
       content: ""; position: absolute; left: 8%; right: -4%; bottom: .08em; height: .12em;
       background: var(--rojo); border-radius: 99px; transform: rotate(-2deg); z-index: -1; opacity: .9; }
@@ -157,21 +156,21 @@
     main { max-width: 900px; margin: 0 auto; padding: 0 20px 60px; }
     .intro-texto { font-size: clamp(20px, 2.6vw, 28px); line-height: 1.35; font-weight: 600;
       margin: 72px 0 40px; }
-    .intro-texto em { font-family: var(--mano); font-style: normal; font-size: 1.35em; color: var(--rojo); }
+    .intro-texto em { font-family: var(--mano); font-style: italic; font-weight: 400; font-size: 1.2em; color: var(--rojo); }
 
     /* Tarjetas al estilo Wrapped */
     .cifras { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-bottom: 24px; }
     .cifra { border-radius: 18px; padding: 26px 24px 22px; position: relative; overflow: hidden;
       min-height: 190px; display: flex; flex-direction: column; justify-content: flex-end; }
-    .cifra .numero { display: block; font-family: var(--display); font-weight: 400; line-height: .9;
-      font-size: clamp(56px, 9vw, 104px); letter-spacing: .01em; }
+    .cifra .numero { display: block; font-family: var(--display); font-weight: 900; line-height: .95;
+      font-size: clamp(48px, 7.6vw, 92px); letter-spacing: -.04em; margin-bottom: 6px; }
     .cifra .que { font-size: 15px; font-weight: 600; max-width: 26ch; }
     .cifra .etiqueta { position: absolute; top: 18px; left: 22px; font-family: var(--mano);
-      font-size: 24px; font-weight: 700; transform: rotate(-4deg); opacity: .9; }
+      font-style: italic; font-size: 26px; opacity: .9; }
     .c1 { grid-column: span 4; background: var(--rojo); color: #fff; }
     .c2 { grid-column: span 2; background: var(--crema); color: #141414; }
     .c3 { grid-column: span 3; background: var(--negro); color: var(--texto); border: 2px solid var(--rojo); }
-    .c3 .numero { font-size: clamp(44px, 6.4vw, 78px); color: var(--rojo); }
+    .c3 .numero { font-size: clamp(38px, 5.6vw, 68px); color: var(--rojo); }
     .c4 { grid-column: span 3; background: var(--gris-calido); color: var(--texto); }
     .c5 { grid-column: span 2; background: var(--bordo); color: var(--texto); }
     .c6 { grid-column: span 4; background: var(--crema); color: #141414; }
@@ -184,24 +183,23 @@
     /* Secciones como capítulos */
     section { border-top: 1px solid var(--borde); padding: 56px 0 8px; }
     .capitulo { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
-    .ep-num { font-family: var(--display); font-size: 22px; letter-spacing: .08em; color: var(--rojo); }
+    .ep-num { font: 900 15px var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--rojo); }
     .herramienta { display: inline-block; background: rgba(255,255,255,.08); color: var(--texto);
       border: 1px solid rgba(255,255,255,.18); font-size: 12px; font-weight: 600; text-transform: uppercase;
       letter-spacing: .08em; padding: 3px 10px; border-radius: 99px; }
-    h2 { font-family: var(--cuerpo); font-weight: 800; font-size: clamp(28px, 4.2vw, 42px);
-      line-height: 1.08; letter-spacing: -.02em; margin: 0 0 14px; }
+    h2 { font-family: var(--display); font-weight: 900; font-size: clamp(30px, 4.6vw, 46px);
+      line-height: 1.04; letter-spacing: -.035em; margin: 0 0 14px; }
     p { margin: 0 0 16px; }
     .pendiente { color: var(--texto-suave); font-style: italic; }
     .grafico { background: #fff; border-radius: 12px; margin: 20px 0 28px; overflow: hidden;
       box-shadow: 0 24px 60px rgba(0,0,0,.45); padding: 8px; }
 
-    #conclusiones h2 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 8vw, 96px);
-      letter-spacing: .01em; line-height: .9; }
+    #conclusiones h2 { font-weight: 900; font-size: clamp(44px, 7vw, 84px); letter-spacing: -.04em; line-height: .95; }
 
     /* Final: ¿seguís mirando? */
     .final { text-align: center; padding: 80px 20px 40px; border-top: 1px solid var(--borde); }
-    .final .pregunta { font-family: var(--display); font-size: clamp(44px, 7vw, 84px); line-height: .9; margin: 0 0 10px; }
-    .final .firma { font-family: var(--mano); font-size: 34px; color: var(--rojo); margin: 0 0 24px; transform: rotate(-3deg); }
+    .final .pregunta { font: 900 clamp(40px, 6.6vw, 80px)/.95 var(--display); letter-spacing: -.04em; margin: 0 0 10px; }
+    .final .firma { font-family: var(--mano); font-style: italic; font-size: 38px; color: var(--rojo); margin: 0 0 24px; }
     .botones { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     .boton { font: 700 16px var(--cuerpo); padding: 12px 22px; border-radius: 4px; text-decoration: none; }
     .boton.blanco { background: var(--texto); color: #000; }
@@ -241,8 +239,8 @@
   <div class="linea"></div>
   <div class="rayas"></div>
   <div class="logo">
-    <span class="fila"><b style="animation-delay:.9s">N</b><b style="animation-delay:.98s">E</b><b style="animation-delay:1.06s">T</b><b style="animation-delay:1.14s">F</b><b style="animation-delay:1.22s">L</b><b style="animation-delay:1.3s">I</b><b style="animation-delay:1.38s">X</b></span>
-    <span class="fila"><b style="animation-delay:1.55s">W</b><b style="animation-delay:1.62s">R</b><b style="animation-delay:1.69s">A</b><b style="animation-delay:1.76s">P</b><b style="animation-delay:1.83s">P</b><b style="animation-delay:1.9s">E</b><b style="animation-delay:1.97s">D</b></span>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="">
+    <span class="wrapped">WRAPPED</span>
   </div>
   <button id="saltar" type="button">Saltar intro</button>
 </div>
@@ -261,7 +259,7 @@
         </div>
         <div class="titulo-tele">
           <div class="anio">2026 · mi año en series y películas</div>
-          <h1><span class="netflix">NETFLIX</span><span class="wrapped">WRAPPED</span></h1>
+          <h1><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix"><span class="wrapped">WRAPPED</span></h1>
           <span class="de">de Narela</span>
         </div>
         <div class="control">
@@ -357,7 +355,7 @@
       Descargar tu información personal (archivo <code>ViewingActivity.csv</code>).
       Usé solo mi perfil, saqué trailers, avances y vistas de menos de 2 minutos, y pasé la hora a Argentina.
     </p>
-    <p>Trabajo práctico de Visualización de la Información · ITBA · 2026. Proyecto personal, sin relación con Netflix.</p>
+    <p>Trabajo práctico de Visualización de la Información · ITBA · 2026. Proyecto personal hecho con mis datos; no es un producto oficial de Netflix.</p>
   </footer>
 
 </main>
