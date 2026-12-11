@@ -1,21 +1,21 @@
-serie,inicio,fin,genero,capitulos,dias_que_la_vi,dias_en_curso,horas
-Outlander,2026-01-21,2026-01-26,De época,9,5,5,7.7
-Bridgerton,2026-01-30,2026-03-02,De época,8,4,31,8.3
-Love Life,2026-02-21,2026-02-23,Romance,20,2,2,9.7
-Love Is Blind,2026-02-22,2026-03-13,Reality,13,9,19,13.4
-Rick and Morty,2026-03-21,2026-03-27,Animación,7,2,6,2.7
-Heartbreak High,2026-03-28,2026-03-31,Drama,8,3,3,6.2
-How To Get To Heaven From Belfast,2026-04-16,2026-04-30,Comedia,8,8,14,6.7
-Envious,2026-04-30,2026-05-04,Comedia,10,4,4,4.2
-BEEF,2026-05-02,2026-05-06,Comedia,6,3,4,4.1
-Unchosen,2026-05-06,2026-05-08,Policial y thriller,5,2,2,3.7
-The Four Seasons,2026-06-16,2026-06-19,Comedia,8,3,3,3.8
-Community,2026-08-02,2026-08-04,Comedia,9,2,2,3.1
-Love Is Blind: Argentina,2026-08-05,2026-08-17,Reality,11,4,12,9.9
-Moria,2026-08-14,2026-08-16,Drama,8,2,2,4.6
-Death Inc.,2026-08-22,2026-08-24,Comedia,6,2,2,3.0
-East of Eden,2026-10-15,2026-10-18,De época,7,3,3,6.6
-Nobody Wants This,2026-10-22,2026-11-04,Romance,10,2,13,4.9
-Black Doves,2026-11-09,2026-11-17,Policial y thriller,6,4,8,5.1
-The Body,2026-11-16,2026-11-21,Drama,8,4,5,7.1
-The Empress,2026-11-24,2026-12-05,De época,6,9,11,5.6
+serie,inicio,fin,genero,capitulos,dias_que_la_vi,dias_en_curso,horas,capitulos_por_dia,capitulos_por_dia_visto,ritmo
+Outlander,2026-01-21,2026-01-26,De época,9,5,5,7.7,1.8,1.8,De a poco
+Bridgerton,2026-01-30,2026-03-02,De época,8,4,31,8.3,0.3,2.0,De a poco
+Love Life,2026-02-21,2026-02-23,Romance,20,2,2,9.7,10.0,10.0,Maratón
+Love Is Blind,2026-02-22,2026-03-13,Reality,13,9,19,13.4,0.7,1.4,De a poco
+Rick and Morty,2026-03-21,2026-03-27,Animación,7,2,6,2.7,1.2,3.5,De a poco
+Heartbreak High,2026-03-28,2026-03-31,Drama,8,3,3,6.2,2.7,2.7,De a poco
+How To Get To Heaven From Belfast,2026-04-16,2026-04-30,Comedia,8,8,14,6.7,0.6,1.0,De a poco
+Envious,2026-04-30,2026-05-04,Comedia,10,4,4,4.2,2.5,2.5,De a poco
+BEEF,2026-05-02,2026-05-06,Comedia,6,3,4,4.1,1.5,2.0,De a poco
+Unchosen,2026-05-06,2026-05-08,Policial y thriller,5,2,2,3.7,2.5,2.5,De a poco
+The Four Seasons,2026-06-16,2026-06-19,Comedia,8,3,3,3.8,2.7,2.7,De a poco
+Community,2026-08-02,2026-08-04,Comedia,9,2,2,3.1,4.5,4.5,Maratón
+Love Is Blind: Argentina,2026-08-05,2026-08-17,Reality,11,4,12,9.9,0.9,2.8,De a poco
+Moria,2026-08-14,2026-08-16,Drama,8,2,2,4.6,4.0,4.0,Maratón
+Death Inc.,2026-08-22,2026-08-24,Comedia,6,2,2,3.0,3.0,3.0,Maratón
+East of Eden,2026-10-15,2026-10-18,De época,7,3,3,6.6,2.3,2.3,De a poco
+Nobody Wants This,2026-10-22,2026-11-04,Romance,10,2,13,4.9,0.8,5.0,De a poco
+Black Doves,2026-11-09,2026-11-17,Policial y thriller,6,4,8,5.1,0.8,1.5,De a poco
+The Body,2026-11-16,2026-11-21,Drama,8,4,5,7.1,1.6,2.0,De a poco
+The Empress,2026-11-24,2026-12-05,De época,6,9,11,5.6,0.5,0.7,De a poco

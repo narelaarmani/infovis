@@ -180,13 +180,18 @@ def rawgraphs_gantt_series(vistas):
         if capitulos < MINIMO_CAPITULOS_GANTT:
             continue
         dias = sorted({v["inicio"].date() for v in vs})
+        en_curso = (dias[-1] - dias[0]).days + 1
+        # Normalizo por capítulo: una serie larga tarda más aunque la mire al mismo ritmo
         filas.append([serie, dias[0].isoformat(), (dias[-1] + timedelta(days=1)).isoformat(),
-                      vs[0]["genero"], capitulos, len(dias),
-                      (dias[-1] - dias[0]).days + 1, horas(sum(v["segundos"] for v in vs))])
+                      vs[0]["genero"], capitulos, len(dias), en_curso,
+                      horas(sum(v["segundos"] for v in vs)),
+                      round(capitulos / en_curso, 1),      # ritmo de punta a punta
+                      round(capitulos / len(dias), 1),     # ritmo los días que la miré
+                      "Maratón" if capitulos / en_curso >= EPISODIOS_MARATON else "De a poco"])
     filas.sort(key=lambda f: f[1])
     escribir("rawgraphs-gantt-series.csv",
              ["serie", "inicio", "fin", "genero", "capitulos", "dias_que_la_vi",
-              "dias_en_curso", "horas"], filas)
+              "dias_en_curso", "horas", "capitulos_por_dia", "capitulos_por_dia_visto", "ritmo"], filas)
 
 
 def tableau_maratones(vistas):
