@@ -191,6 +191,7 @@
       line-height: 1.04; letter-spacing: -.035em; margin: 0 0 14px; }
     p { margin: 0 0 16px; }
     .pendiente { color: var(--texto-suave); font-style: italic; }
+    .ayuda { color: var(--texto-suave); font-size: 15px; }
     .grafico { background: #fff; border-radius: 12px; margin: 20px 0 28px; overflow: hidden;
       box-shadow: 0 24px 60px rgba(0,0,0,.45); padding: 8px; }
 
@@ -296,16 +297,16 @@
     <p>Cada barra suma las horas que vi de cada género, semana a semana. El año arrancó con series <strong>de época</strong> (Outlander y Bridgerton) y en febrero el <strong>romance</strong> pegó un salto con Love Life. Pero desde abril la <strong>comedia</strong> empezó a sumar de a poco y terminó primera, con 38 horas.</p>
     <p>Lo que más me sorprendió: la comedia ganó sin ninguna serie larga (la que más vi no llega a 7 horas). Ganó por constancia, no por una maratón. En cambio, casi todo el reality es una sola franquicia: Love Is Blind y su versión argentina.</p>
     <div class="grafico">
-      <div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31166986"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31166986/thumbnail" width="100%" alt="Bar chart race: horas acumuladas por género en 2026"></noscript></div>
+      <div id="carrera-generos" style="min-height:520px"><noscript><img src="https://public.flourish.studio/visualisation/31166986/thumbnail" width="100%" alt="Bar chart race: horas acumuladas por género en 2026"></noscript></div>
     </div>
   </section>
 
   <section id="tipo" class="revelar">
     <div class="capitulo"><span class="ep-num">E2</span><span class="herramienta">Tableau Public</span></div>
-    <h2>¿Miro más series o películas?</h2>
+    <h2>¿Miro más <span style="color:var(--rojo)">series</span> o <span style="color:var(--texto-suave)">películas</span>?</h2>
     <p>Series, por lejos: el <strong>82 %</strong> de mis horas fueron series (146 h) y solo el 18 % películas (33 h). Y no es que mire pocas películas: vi 21 distintas, contra 38 series. Pasa que una serie se come muchas más horas que una película, y una vez que arranco una, sigo.</p>
-    <div class="grafico">
-      <tableau-viz src="https://public.tableau.com/views/NetflixWrapped2026-Maratones/Dashboard2" width="100%" height="420" toolbar="hidden" hide-tabs></tableau-viz>
+    <div class="grafico" style="width:fit-content; margin-left:auto; margin-right:auto;">
+      <tableau-viz src="https://public.tableau.com/views/NetflixWrapped2026-Maratones/Dashboard2" width="500" height="350" toolbar="hidden" hide-tabs></tableau-viz>
     </div>
   </section>
 
@@ -315,7 +316,7 @@
     <p>Cada celda es cuántas horas miré a esa hora y ese día: cuanto más oscura, más horas. Soy de mirar de noche: más de la mitad de las horas (54 %) las empecé entre las 20 y la 1, y la hora pico son las <strong>22</strong>.</p>
     <p>El sábado es otro mundo: es el único día en que miro tanto de tarde como de noche, y con el domingo son las únicas madrugadas. El jueves, que no esperaba, es mi segundo día de la semana.</p>
     <div class="grafico">
-      <iframe title="¿A qué hora miro Netflix?" aria-label="Table" id="datawrapper-chart-EZkN8" src="https://datawrapper.dwcdn.net/EZkN8/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="900" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+      <iframe title="¿A qué hora miro Netflix?" aria-label="Table" id="datawrapper-chart-EZkN8" src="https://datawrapper.dwcdn.net/EZkN8/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="900" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
     </div>
   </section>
 
@@ -333,8 +334,9 @@
     <h2>¿Hago maratones?</h2>
     <p>Cuento como <strong>maratón</strong> ver 3 o más capítulos de la misma serie el mismo día. Me pasó <strong>35 veces</strong> en el año, y en esos días se fueron 90 de las 146 horas de series: casi dos tercios.</p>
     <p>La más grande fue Love Life: 17 capítulos un sábado de febrero, más de 8 horas. Mis días de maratón son el sábado y, de nuevo, el jueves (9 maratones cada uno).</p>
-    <div class="grafico">
-      <tableau-viz src="https://public.tableau.com/views/NetflixWrapped2026-Maratones/Dashboard1" width="100%" height="800" toolbar="hidden" hide-tabs></tableau-viz>
+    <p class="ayuda">El gráfico está por mes, en rojo los capítulos que vi en días de maratón. Pasá el mouse por los nombres de los meses y tocá el <strong>+</strong> para bajar a semanas y días.</p>
+    <div class="grafico" style="padding:0; width:fit-content; max-width:100%; margin-left:auto; margin-right:auto;">
+      <tableau-viz src="https://public.tableau.com/views/NetflixWrapped2026-Maratones/Dashboard1" width="860" height="800" toolbar="hidden" hide-tabs></tableau-viz>
     </div>
   </section>
 
@@ -428,6 +430,27 @@
       });
     }, { threshold: 0.15 });
     document.querySelectorAll('.revelar').forEach(function (el) { obs.observe(el); });
+  })();
+</script>
+<script>
+  // ---------- La carrera de géneros arranca recién cuando llegás a verla ----------
+  (function () {
+    var caja = document.getElementById('carrera-generos');
+    function cargar() {
+      var div = document.createElement('div');
+      div.className = 'flourish-embed flourish-bar-chart-race';
+      div.dataset.src = 'visualisation/31166986';
+      caja.appendChild(div);
+      var js = document.createElement('script');
+      js.src = 'https://public.flourish.studio/resources/embed.js';
+      document.body.appendChild(js);
+    }
+    var obs = new IntersectionObserver(function (entradas) {
+      if (!entradas[0].isIntersecting) return;
+      obs.disconnect();
+      cargar();
+    }, { threshold: 0.4 });
+    obs.observe(caja);
   })();
 </script>
 <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
